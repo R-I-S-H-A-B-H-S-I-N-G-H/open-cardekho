@@ -1,0 +1,37 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/te/mercedes-benz/maybach-sl-680/pictures",
+  "generatedAt": "2026-04-15T12:21:52.646Z",
+  "summary": {
+    "exterior": 9,
+    "interior": 7,
+    "colors": 2,
+    "total": 18
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/Maybach-SL-680/12398/1763536529976/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/Maybach-SL-680/12398/1742291503970/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/Maybach-SL-680/12398/1742291503970/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/Maybach-SL-680/12398/1742291503970/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/Maybach-SL-680/12398/1742291503970/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/Maybach-SL-680/12398/1742291503970/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/Maybach-SL-680/12398/1742291503970/side-view-(right)-38.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/Maybach-SL-680/12398/1742291503970/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/Maybach-SL-680/12398/1742291503970/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/Maybach-SL-680/12398/1742291557288/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/Maybach-SL-680/12398/1742291557288/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/Maybach-SL-680/12398/1742291557288/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/Maybach-SL-680/12398/1742291557288/center-console-55.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/Maybach-SL-680/12398/1742291557288/glovebox-(closed)-129.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/Maybach-SL-680/12398/1742291557288/open-trunk-49.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/Maybach-SL-680/12398/1742291557288/interior-image-207.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/Maybach-SL-680/12398/1742291615663/white-magno_d0d3d1.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/Maybach-SL-680/12398/1742291615663/red-metallic_de2d38.jpg"
+    ]
+  }
+}

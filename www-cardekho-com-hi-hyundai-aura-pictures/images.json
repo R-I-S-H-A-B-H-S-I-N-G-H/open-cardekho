@@ -1,0 +1,40 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/hi/hyundai/aura/pictures",
+  "generatedAt": "2026-04-15T12:07:33.941Z",
+  "summary": {
+    "exterior": 10,
+    "interior": 6,
+    "colors": 5,
+    "total": 21
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Aura/10125/1762429751468/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Aura/10126/1694588549389/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Aura/10126/1694588549389/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Aura/10126/1694588549389/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Aura/10126/1694588549389/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Aura/10126/1694588549389/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Aura/10126/1694588549389/side-view-(right)-38.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Aura/10125/1739874730775/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Aura/10125/1739874730775/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Aura/10126/1694588549389/door-handle-45.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Aura/10126/1694588492903/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Aura/10126/1694588492903/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Aura/10126/1694588492903/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Aura/10126/1694588492903/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Aura/10126/1694588492903/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Aura/10126/1694588492903/parking-camera-display-136.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/Aura/10126/1694588903385/221_typhoon-silver_b4b9c4.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/Aura/10126/1694588903385/226_starry-night_2b3953.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/Aura/10126/1694588903385/224_Atlas-white_e9ebee.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/Aura/10126/1694588903385/225_titan-grey_464a4e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/Aura/10126/1694588903385/223_aqua-teal_38708a.jpg"
+    ]
+  }
+}

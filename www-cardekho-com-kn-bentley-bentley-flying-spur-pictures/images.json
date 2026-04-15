@@ -1,0 +1,45 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/kn/Bentley/Bentley_Flying_Spur/pictures",
+  "generatedAt": "2026-04-15T12:09:40.335Z",
+  "summary": {
+    "exterior": 5,
+    "interior": 7,
+    "colors": 14,
+    "total": 26
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Bentley/Flying-Spur/11205/1769061207122/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Bentley/Flying-Spur/11205/1695731373293/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Bentley/Flying-Spur/11205/1750058510734/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Bentley/Flying-Spur/11205/1750058510734/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Bentley/Flying-Spur/11205/1750058510734/exterior-image-166.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Bentley/Flying-Spur/11205/1695731318763/passenger-view-56.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Bentley/Flying-Spur/11205/1695731318763/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Bentley/Flying-Spur/11205/1695731318763/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Bentley/Flying-Spur/11205/1695731318763/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Bentley/Flying-Spur/11205/1695731318763/upholstery-details-135.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Bentley/Flying-Spur/11205/1695731318763/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Bentley/Flying-Spur/11205/1695731318763/infotainment-system-main-menu-183.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Flying-Spur/11205/1695785524301/231_Bronze_2b1814.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Flying-Spur/11205/1695785524301/228_Verdant_4d524e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Flying-Spur/11205/1695785524301/225_Glacier-White_a8a79f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Flying-Spur/11205/1695785524301/221_Moonbeam_cacccc.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Flying-Spur/11205/1695785524301/224_onyx-black_303030.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Flying-Spur/11205/1695785524301/229_Alpine-Green_646453.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Flying-Spur/11205/1695785524301/224_Special-Magnolia_6e6049.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Flying-Spur/11205/1695785524301/223_Black-Sapphire-over-Sequin-Blue_0d213f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Flying-Spur/11205/1695785524301/227_St-James-Red_4e0d10.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Flying-Spur/11205/1695785524301/232_Windsor-Blue_5c6062.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Flying-Spur/11205/1695785524301/226_Grey-Violet_393648.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Flying-Spur/11205/1695785524301/222_Rose-Gold-over-Magnetic_826151.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Flying-Spur/11205/1695785524301/233_Blue-Crystal_385971.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Flying-Spur/11205/1695785524301/230_Orange-Flame_a9512d.jpg"
+    ]
+  }
+}

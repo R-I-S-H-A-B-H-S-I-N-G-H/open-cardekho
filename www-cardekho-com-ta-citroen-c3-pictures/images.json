@@ -1,0 +1,44 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ta/citroen/c3/pictures",
+  "generatedAt": "2026-04-15T12:17:22.606Z",
+  "summary": {
+    "exterior": 5,
+    "interior": 15,
+    "colors": 5,
+    "total": 25
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Citroen/C3/10946/1758802259604/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Citroen/C3/10946/1755323798925/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Citroen/C3/10946/1755323798925/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Citroen/C3/10946/1755323798925/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Citroen/C3/10946/1755323798925/front-fog-lamp-41.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Citroen/C3/10946/1755323830782/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Citroen/C3/10946/1746607216930/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Citroen/C3/10946/1746607216930/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Citroen/C3/10946/1755323830782/steering-controls-138.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Citroen/C3/10946/1746607216930/configuration-selector-knob-140.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Citroen/C3/10946/1746607216930/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Citroen/C3/10946/1746607216930/seats-(aerial-view)-53.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Citroen/C3/10946/1746607216930/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Citroen/C3/10946/1746607216930/glovebox-130.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Citroen/C3/10946/1746607216930/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Citroen/C3/10946/1746607216930/ac-controls-151.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Citroen/C3/10946/1746607216930/door-controls-40.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Citroen/C3/10946/1755323830782/airbags-94.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Citroen/C3/10946/1746607216930/seat-belt-95.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Citroen/C3/10946/1746607216930/child-seat-201.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Citroen/C3/9894/1708934575057/223_Polar-White_FEFFFF.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Citroen/C3/10947/1760354764094/PERLA-NERA-BLACK_121212.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Citroen/C3/10947/1760354764094/STEEL-GREY_77808c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Citroen/C3/10947/1760354764094/GARNET-RED_9c1c20.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Citroen/C3/10947/1760354764094/COSMO-BLUE_224672.jpg"
+    ]
+  }
+}

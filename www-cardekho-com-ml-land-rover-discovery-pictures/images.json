@@ -1,0 +1,39 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ml/land-rover/discovery/pictures",
+  "generatedAt": "2026-04-15T12:14:52.177Z",
+  "summary": {
+    "exterior": 5,
+    "interior": 3,
+    "colors": 12,
+    "total": 20
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Discovery/8520/1767783067458/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Discovery/8520/Land-Rover-Discovery-3.0-Diesel-S/1686299272119/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Discovery/8520/Land-Rover-Discovery-3.0-Diesel-S/1686299272119/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Discovery/8520/Land-Rover-Discovery-3.0-Diesel-S/1686299272119/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Discovery/8520/Land-Rover-Discovery-3.0-Diesel-S/1686299272119/side-mirror-(body)-93.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Land-Rover/Discovery/8520/Land-Rover-Discovery-3.0-Diesel-S/1686299432256/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Land-Rover/Discovery/8520/Land-Rover-Discovery-3.0-Diesel-S/1686299432256/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Land-Rover/Discovery/8520/Land-Rover-Discovery-3.0-Diesel-S/1686299432256/infotainment-system-main-menu-183.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Discovery/8520/1764310370977/Lantau-Bronze_b6a69b.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Discovery/8520/1764311530257/Eiger-Grey_5c5b61.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Discovery/8520/1764311530257/Carpathian-Grey_1d1d1d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Discovery/8520/1764311530257/Sedona-Red_39120e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Discovery/8520/1764311530257/Fuji-White_e3e3e1.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Discovery/8520/1764310370977/Carpathian-Grey_171717.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Discovery/8520/1764310370977/Eiger-Grey_2d2d2f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Discovery/8520/1764310370977/Varesine-Blue_1d2127.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Discovery/8520/1764310370977/Santorini-Black_010101.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Discovery/8520/1764310370977/Fuji-White_dcdcda.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Discovery/8520/1764310370977/Charente-Grey_474141.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Discovery/8520/1764311530257/Varesine-Blue_1c2028.jpg"
+    ]
+  }
+}

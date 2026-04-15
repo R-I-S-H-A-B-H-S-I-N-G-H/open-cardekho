@@ -1,0 +1,46 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ml/kia/ev9/pictures",
+  "generatedAt": "2026-04-15T12:14:45.751Z",
+  "summary": {
+    "exterior": 13,
+    "interior": 9,
+    "colors": 5,
+    "total": 27
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Kia/EV9/9560/1755866894528/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Kia/EV9/9560/1727949076624/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Kia/EV9/9560/1727949076624/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Kia/EV9/9560/1727949076624/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Kia/EV9/9560/1727949076624/side-view-(right)-38.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Kia/EV9/9560/1727949076624/top-view-117.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Kia/EV9/9560/1727949076624/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Kia/EV9/9560/1749270239850/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Kia/EV9/9560/1749270239850/exterior-image-167.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Kia/EV9/9560/1749270239850/exterior-image-168.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Kia/EV9/9560/1749270239850/exterior-image-169.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Kia/EV9/9560/1727949076624/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Kia/EV9/9560/1727949076624/wheel-42.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Kia/EV9/9560/1727949026738/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Kia/EV9/9560/1727949026738/rear-view-mirror-courtesy-lamps-64.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Kia/EV9/9560/1727949026738/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Kia/EV9/9560/1727949026738/recessed-steering-controls-139.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Kia/EV9/9560/1727949026738/seats-(aerial-view)-53.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Kia/EV9/9560/1727949026738/parking-camera-display-136.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Kia/EV9/9560/1727949026738/speakers-58.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Kia/EV9/9560/1727949026738/sun-roof-moon-roof-81.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Kia/EV9/9560/1749270315758/interior-image-207.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Kia/EV9/9560/1727949124464/224_Panthera-Metal_3e444c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Kia/EV9/9560/1727949124464/225_Pebble-Gray_80868e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Kia/EV9/9560/1727949124464/223_Aurora-Black-Pearl_292c2f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Kia/EV9/9560/1727949124464/222_Snow-White-Pearl_f3f3f3.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Kia/EV9/9560/1727949124464/221_Ocean-Blue-Pearl_113553.jpg"
+    ]
+  }
+}

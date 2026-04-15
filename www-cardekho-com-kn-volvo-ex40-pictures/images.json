@@ -1,0 +1,52 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/kn/volvo/ex40/pictures",
+  "generatedAt": "2026-04-15T12:12:32.861Z",
+  "summary": {
+    "exterior": 12,
+    "interior": 15,
+    "colors": 6,
+    "total": 33
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volvo/EX40/11561/1752651534577/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volvo/EX40/11561/1752648211991/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volvo/EX40/11561/1752648211991/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volvo/EX40/11561/1752648211991/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volvo/EX40/11561/1752648211991/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volvo/EX40/11561/1752648211991/window-line-158.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volvo/EX40/11561/1752648211991/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volvo/EX40/11561/1752648211991/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volvo/EX40/11561/1752648211991/ev-charging-port-open-229.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volvo/EX40/11561/1752648211991/roof-rails-124.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volvo/EX40/11561/1752648211991/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volvo/EX40/11561/1752648211991/seats-(aerial-view)-53.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volvo/EX40/11561/1752648502718/adas-camera-front-254.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volvo/EX40/11561/1752648502718/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volvo/EX40/11561/1752648502718/dashboard-controls-262.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volvo/EX40/11561/1752648502718/rear-view-mirror-courtesy-lamps-64.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volvo/EX40/11561/1752648502718/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volvo/EX40/11561/1752648502718/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volvo/EX40/11561/1752648502718/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volvo/EX40/11561/1752648502718/upholstery-with-stitching-271.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volvo/EX40/11561/1752648502718/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volvo/EX40/11561/1752648502718/glovebox-(closed)-129.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volvo/EX40/11561/1752648502718/open-trunk-49.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volvo/EX40/11561/1752648502718/luggage-hook-323.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volvo/EX40/11561/1752648502718/navigation-or-infotainment-mid-closeup-112.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volvo/EX40/11561/1752648502718/speakers-58.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volvo/EX40/11561/1752648502718/wireless-charging-pad-206.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Volvo/EX40/11561/1752648814182/Sand-Dune_9c8f7e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Volvo/EX40/11561/1752648814182/Onyx-Black_080808.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Volvo/EX40/11561/1752648814182/Fjord-Blue_2c3d4d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Volvo/EX40/11561/1752648814182/Crystal-White_b3b3b3.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Volvo/EX40/11561/1752648814182/Sage-Green_4d524c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Volvo/EX40/11561/1752648814182/Cloud-Blue_94a0ac.jpg"
+    ]
+  }
+}

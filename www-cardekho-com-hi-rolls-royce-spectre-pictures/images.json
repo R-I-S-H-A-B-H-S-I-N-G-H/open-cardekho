@@ -1,0 +1,52 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/hi/rolls-royce/spectre/pictures",
+  "generatedAt": "2026-04-15T12:08:53.802Z",
+  "summary": {
+    "exterior": 12,
+    "interior": 9,
+    "colors": 12,
+    "total": 33
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Rolls-Royce/Spectre/11100/1769073247904/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Rolls-Royce/Spectre/11100/1705661590820/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Rolls-Royce/Spectre/11100/1705661590820/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Rolls-Royce/Spectre/11100/1705661590820/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Rolls-Royce/Spectre/11100/1705661590820/top-view-117.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Rolls-Royce/Spectre/11100/1705661590820/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Rolls-Royce/Spectre/11100/1705661590820/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Rolls-Royce/Spectre/11100/1705661590820/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Rolls-Royce/Spectre/11100/1705661590820/side-mirror-(glass)-92.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Rolls-Royce/Spectre/11100/1705661590820/front-fog-lamp-41.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Rolls-Royce/Spectre/11100/1705661590820/taillight-44.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Rolls-Royce/Spectre/11100/1705661590820/front-grill---logo-98.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Rolls-Royce/Spectre/11100/1705661554304/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Rolls-Royce/Spectre/11100/1705661554304/rear-view-mirror-courtesy-lamps-64.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Rolls-Royce/Spectre/11100/1705661554304/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Rolls-Royce/Spectre/11100/1705661554304/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Rolls-Royce/Spectre/11100/1705661554304/upholstery-details-135.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Rolls-Royce/Spectre/11100/1705661554304/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Rolls-Royce/Spectre/11100/1705661554304/center-console-55.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Rolls-Royce/Spectre/11100/1705661554304/glovebox-(closed)-129.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Rolls-Royce/Spectre/11100/1705661554304/front-air-vents-144.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Spectre/11100/1705727629517/Jubilee-Silver_5e605f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Spectre/11100/1705724347235/Belladonna-Purple_29202a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Spectre/11100/1705724347235/Dark-Emerald_0a120b.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Spectre/11100/1705727629517/English-White_c2c5c2.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Spectre/11100/1705724347235/Black-Diamond_0f1014.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Spectre/11100/1705728719790/Scala-Red_380a10.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Spectre/11100/1705724347235/Contrast-Tungsten_1f252c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Spectre/11100/1705727629517/Iguazu-Blue_223143.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Spectre/11100/1705727629517/Midnight-Sapphire_0a0f18.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Spectre/11100/1705728719790/Tempest-Grey_6b6b69.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Spectre/11100/1705724347235/Bohemian-Red_1c0f0f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Spectre/11100/1705724347235/Anthracite_2d2f31.jpg"
+    ]
+  }
+}

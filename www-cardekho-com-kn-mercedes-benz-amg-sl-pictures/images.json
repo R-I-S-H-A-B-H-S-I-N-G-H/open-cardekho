@@ -1,0 +1,47 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/kn/mercedes-benz/amg-sl/pictures",
+  "generatedAt": "2026-04-15T12:11:36.060Z",
+  "summary": {
+    "exterior": 6,
+    "interior": 14,
+    "colors": 8,
+    "total": 28
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-SL/10162/1763470676406/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-SL/10162/1687429008165/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-SL/10162/1698114799987/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-SL/10162/1687429008165/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-SL/10162/1687429008165/top-view-117.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-SL/10162/1687429008165/wheel-42.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-SL/10162/1687429269782/engine-50.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-SL/10162/1687429269782/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-SL/10162/1687429269782/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-SL/10162/1687429269782/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-SL/10162/1687429269782/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-SL/10162/1687429269782/speakers-58.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-SL/10162/1687429269782/ambient-lighting-view-181.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-SL/10162/1687429269782/interior-image-207.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-SL/10162/1687429269782/interior-image-208.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-SL/10162/1687429269782/interior-image-209.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-SL/10162/1687429269782/interior-image-210.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-SL/10162/1687429269782/interior-image-211.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-SL/10162/1687429269782/interior-image-212.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-SL/10162/1687429269782/interior-image-213.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/AMG-SL/10162/1687431671216/224_Selenite-grey_6a6d76.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/AMG-SL/10162/1687431671216/221_Spectral-blue-magno_437ab5.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/AMG-SL/10162/1687431671216/226_alpine-grey-solid_99989e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/AMG-SL/10162/1687431671216/228_Hyper-blue_2d7f92.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/AMG-SL/10162/1687431671216/227_Monza-grey-magno_5e5c5f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/AMG-SL/10162/1687431671216/225_patagonia-red-bright_700e16.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/AMG-SL/10162/1687431671216/223_Obsidian-black_55555d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/AMG-SL/10162/1687431671216/222_opalite-white-bright_b9b9bb.jpg"
+    ]
+  }
+}

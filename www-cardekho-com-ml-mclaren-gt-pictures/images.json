@@ -1,0 +1,67 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ml/mclaren/gt/pictures",
+  "generatedAt": "2026-04-15T12:15:24.864Z",
+  "summary": {
+    "exterior": 6,
+    "interior": 5,
+    "colors": 37,
+    "total": 48
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mclaren/GT/9171/1771075439216/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mclaren/GT/9171/1656083331448/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mclaren/GT/9171/1656083331448/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mclaren/GT/9171/1742619620718/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mclaren/GT/9171/1742619620718/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mclaren/GT/9171/1656083331448/headlight-43.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mclaren/GT/9171/1656083387258/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mclaren/GT/9171/1656083387258/right-corner-front-view-137.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mclaren/GT/9171/1656083387258/rear-view-mirror-courtesy-lamps-64.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mclaren/GT/9171/1656083387258/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mclaren/GT/9171/1656083387258/infotainment-system-main-menu-183.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656405766075/255_Amethyst-Black_040406.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656321969757/237_Onyx-Black_040404.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656321969757/251_Blade-Silver_292524.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656321969757/239_McLaren-Orange_914406.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656321969757/245_Flux-Green_4a4d02.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656321969757/221_Cosmos_020202.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656405766075/227_Vega-Blue_111d49.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656405766075/232_Sarthe-Grey_212528.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656405766075/226_Ventura-Orange_c56e23.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656405766075/250_Borealis_110b0b.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656321969757/233_Saros_323940.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656405766075/248_Ceramic-Grey_383c45.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656405766075/243_Helios-Orange_f8ae66.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656321969757/234_Plateaux_1b1c22.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656405766075/222_Volcano-Yellow_9b7207.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656405766075/223_Volcano-Blue_031e57.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656405766075/228_Tokyo-Cyan_005953.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656321969757/229_Supernova-Silver_5e5b5c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656321969757/242_Ice-Silver_6f777e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656405766075/236_Papaya-Spark_8d3809.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656321969757/244_Glacier-White_c0c9c9.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656405766075/230_Silica-White_e7e7e5.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656405766075/240_Ludus-Blue_0b395c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656321969757/238_Namaka-Blue_080c17.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656321969757/246_Ember-Orange_6e1b0a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656321969757/231_Serpentine_39454a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656313810182/254_Anthracite_090634.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656405766075/224_Viridian_242625.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656405766075/247_Cirrus-Grey_babbc0.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656321969757/256_Amaranth-Red_8e293d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656321969757/225_Vermillion-Red_cf616d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656321969757/252_Belize-Blue_96e2e0.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656405766075/241_Lantana-Purple_080713.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656405766075/249_Burton-Blue_060027.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656321969757/253_Aurora-Blue_090634.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656405766075/235_Paris-Blue_5a7292.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mclaren/GT/9171/1656405766075/257_Abyss-Black_040406.jpg"
+    ]
+  }
+}

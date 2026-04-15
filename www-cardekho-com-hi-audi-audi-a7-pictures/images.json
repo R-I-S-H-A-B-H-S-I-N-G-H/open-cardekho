@@ -1,0 +1,41 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/hi/Audi/Audi_A7/pictures",
+  "generatedAt": "2026-04-15T12:02:02.779Z",
+  "summary": {
+    "exterior": 10,
+    "interior": 13,
+    "colors": 0,
+    "total": 23
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/Audi-A7/6866/1554182515859/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/Audi-A7/6866/1554186886022/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/Audi-A7/6866/1554186886022/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/Audi-A7/6866/1554186886022/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/Audi-A7/6866/1554186886022/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/Audi-A7/6866/1554186886022/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/Audi-A7/6866/1554186886022/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/Audi-A7/6866/1554186886022/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/Audi-A7/6866/1554186886022/side-mirror-(glass)-92.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/Audi-A7/6866/1554186886022/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/Audi-A7/6866/1554186718987/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/Audi-A7/6866/1554186718987/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/Audi-A7/6866/1554186718987/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/Audi-A7/6866/1554186718987/front-seats-(passenger-view)-88.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/Audi-A7/6866/1554186718987/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/Audi-A7/6866/1554186718987/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/Audi-A7/6866/1554186718987/center-console-55.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/Audi-A7/6866/1554186718987/glovebox-(closed)-129.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/Audi-A7/6866/1554186718987/open-trunk-49.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/Audi-A7/6866/1554186718987/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/Audi-A7/6866/1554186718987/ac-controls-151.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/Audi-A7/6866/1554186718987/rear-air-vents-86.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/Audi-A7/6866/1554186718987/sun-roof-moon-roof-81.jpg"
+    ],
+    "colors": []
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/bmw/m4-cs/pictures",
+  "generatedAt": "2026-04-15T12:06:39.429Z",
+  "summary": {
+    "exterior": 9,
+    "interior": 3,
+    "colors": 2,
+    "total": 14
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M4-CS/12143/1762778950933/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M4-CS/12143/1735990607555/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M4-CS/12143/1735990607555/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M4-CS/12143/1735990607555/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M4-CS/12143/1735990607555/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M4-CS/12143/1735990607555/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M4-CS/12143/1735990607555/side-view-(right)-38.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M4-CS/12143/1735990607555/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M4-CS/12143/1735990607555/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/M4-CS/12143/1735990576879/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/M4-CS/12143/1735990576879/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/M4-CS/12143/1735990576879/seats-(aerial-view)-53.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/M4-Competition/11702/1725007288521/225_M-Brooklyn-Grey-metallic_878c8f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/M4-Competition/11702/1725007288521/222_Black-Sapphire-metallic_070707.jpg"
+    ]
+  }
+}

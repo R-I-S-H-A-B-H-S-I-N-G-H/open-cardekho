@@ -1,0 +1,44 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ml/bmw/ix/pictures",
+  "generatedAt": "2026-04-15T12:14:04.418Z",
+  "summary": {
+    "exterior": 10,
+    "interior": 8,
+    "colors": 7,
+    "total": 25
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/iX/11610/1775803362233/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/iX/11610/1714375959641/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/iX/11610/1775803362233/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/iX/11610/1775803362233/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/iX/11610/1775803362233/front-right-view-120.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/iX/11610/1775803362233/top-view-117.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/iX/11610/1775803362233/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/iX/11610/1714375959641/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/iX/11610/1775803362233/exterior-image-172.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/iX/11610/1714375959641/grille-97.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/iX/11610/1714376055471/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/iX/11610/1714376055471/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/iX/11610/1714376055471/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/iX/11610/1714376055471/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/iX/11610/1714376055471/upholstery-details-135.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/iX/11610/1714376055471/front-armrest-185.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/iX/11610/1714376055471/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/iX/11610/1714376055471/infotainment-system-main-menu-183.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/iX/11610/1714376264596/227_Oxide-Grey-Metallic_6a6663.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/iX/11610/1714376264596/224_BMW-Individual-Storm-Bay-Metallic_333d45.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/iX/11610/1714376264596/221_Mineral-White_0d0d0d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/iX/11610/1714376264596/225_Phytonic-Blue_112e4e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/iX/11610/1714376264596/223_Sophisto-Grey-Brilliant-Effect_292829.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/iX/11610/1714376264596/222_BMW-Individual-Aventurine-Red-Metallic_43050d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/iX/11610/1714376264596/226_Black-Sapphire_0e0e0e.jpg"
+    ]
+  }
+}

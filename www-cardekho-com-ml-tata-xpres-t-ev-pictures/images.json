@@ -1,0 +1,35 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ml/tata/xpres-t-ev/pictures",
+  "generatedAt": "2026-04-15T12:16:13.370Z",
+  "summary": {
+    "exterior": 11,
+    "interior": 4,
+    "colors": 1,
+    "total": 16
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Xpres-EV/13284/1769161813552/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Xpres-T-EV/13284/1773223198896/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Xpres-T-EV/13284/1773223198896/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Xpres-T-EV/13284/1773223198896/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Xpres-T-EV/13284/1773223198896/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Xpres-T-EV/13284/1773223198896/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Xpres-T-EV/13284/1773223198896/taillight-44.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Xpres-T-EV/13284/1773223198896/front-grill---logo-98.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Xpres-T-EV/13284/1773223198896/engine-50.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Xpres-T-EV/13284/1773223198896/adblue-cap-260.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Xpres-T-EV/13284/1773223198896/abs-working-160.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Xpres-T-EV/13284/1773223169401/spare-wheel-78.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Xpres-T-EV/13284/1773223169401/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Xpres-T-EV/13284/1773223169401/ac-controls-151.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Xpres-T-EV/13284/1773223169401/airbags-94.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Tata/Xpres-T-EV/13284/1773223241018/White_dfdce0.jpg"
+    ]
+  }
+}

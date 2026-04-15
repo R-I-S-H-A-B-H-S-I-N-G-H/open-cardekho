@@ -1,0 +1,47 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ml/volvo/ec40/pictures",
+  "generatedAt": "2026-04-15T12:16:25.966Z",
+  "summary": {
+    "exterior": 12,
+    "interior": 8,
+    "colors": 8,
+    "total": 28
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volvo/EC40/9224/1752650578336/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volvo/EC40/9224/1752650449625/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volvo/EC40/9224/1752650449625/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volvo/EC40/9224/1752650449625/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volvo/EC40/9224/1752650449625/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volvo/EC40/9224/1752650449625/window-line-158.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volvo/EC40/9224/1752650449625/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volvo/EC40/9224/1752650449625/ev-charging-port-open-229.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volvo/EC40/9224/1752650449625/sunroof-(outside)-232.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volvo/EC40/9224/1752650449625/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volvo/EC40/9224/1752650449625/taillight-44.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volvo/EC40/9224/1752650449625/open-trunk-49.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volvo/EC40/9224/1752650531042/adas-camera-front-254.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volvo/EC40/9224/1752650531042/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volvo/EC40/9224/1752650531042/dashboard-controls-262.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volvo/EC40/9224/1752650531042/rear-view-mirror-courtesy-lamps-64.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volvo/EC40/9224/1752650531042/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volvo/EC40/9224/1752650531042/seats-(aerial-view)-53.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volvo/EC40/9224/1752650531042/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volvo/EC40/9224/1752650531042/glovebox-(closed)-129.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Volvo/EC40/9224/1752650647305/Sand-Dune_a39383.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Volvo/EC40/9224/1752650647305/Onyx-Black_0a0a0a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Volvo/EC40/9224/1752650647305/Fjord-Blue_304352.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Volvo/EC40/9224/1752650647305/Silver-Dawn_aba9ae.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Volvo/EC40/9224/1752650647305/Crystal-White_bcbcbc.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Volvo/EC40/9224/1752650647305/Vapour-Grey_76777b.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Volvo/EC40/9224/1752650647305/Sage-Green_505750.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Volvo/EC40/9224/1752650647305/Cloud-Blue_96a2ae.jpg"
+    ]
+  }
+}

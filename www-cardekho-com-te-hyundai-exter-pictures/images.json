@@ -1,0 +1,66 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/te/hyundai/exter/pictures",
+  "generatedAt": "2026-04-15T12:20:30.189Z",
+  "summary": {
+    "exterior": 17,
+    "interior": 22,
+    "colors": 8,
+    "total": 47
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Exter/13342/1774007040413/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Exter/13342/1774006735161/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Exter/13342/1774006735161/window-line-158.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Exter/13342/1774006735161/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Exter/13342/1774006735161/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Exter/13342/1774006735161/side-mirror-(glass)-92.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Exter/13342/1774006735161/antenna-80.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Exter/13342/1774006735161/roof-rails-124.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Exter/13342/1774006735161/rear-spoiler-233.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Exter/13342/1774006735161/rear-bumper-234.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Exter/13342/1774006735161/rear-wiper-134.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Exter/13342/1774006735161/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Exter/13342/1774262744114/front-fog-lamp-41.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Exter/13342/1774006735161/taillight-44.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Exter/13342/1774006735161/rear-reflector-243.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Exter/13342/1774006735161/model-and-badging-100.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Exter/13342/1774006735161/hill-assist-161.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Exter/13342/1774262571515/adas-camera-front-254.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Exter/13342/1774006812993/spare-wheel-78.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Exter/13342/1774006812993/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Exter/13342/1774006812993/passenger-cabin-view-132.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Exter/13342/1774006812993/rear-view-mirror-courtesy-lamps-64.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Exter/13342/1774006812993/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Exter/13342/1774264936846/headlamp-beam-switches-146.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Exter/13342/1774006812993/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Exter/13342/1774006812993/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Exter/13342/1774006812993/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Exter/13342/1774006812993/front-armrest-185.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Exter/13342/1774006812993/glovebox-(closed)-129.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Exter/13342/1774006812993/boot-(open)-122.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Exter/13342/1774006812993/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Exter/13342/1774006812993/apple-carplay-(wired-wireless)-284.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Exter/13342/1774006812993/ac-controls-151.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Exter/13342/1774006812993/front-passenger-ac-vent-291.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Exter/13342/1774006812993/front-air-vents-144.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Exter/13342/1774006812993/hazard-light-switch-189.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Exter/13342/1774006812993/12v-socket-front-326.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Exter/13342/1774006812993/wireless-charging-pad-206.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Exter/13342/1774006812993/airbags-94.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/Exter/13342/1774007774670/titan-black-matte_151515.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/Exter/13342/1774007774670/starry-night_001125.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/Exter/13342/1774007774670/atlas-white_a5a5a5.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/Exter/13342/1774007774670/ranger-khaki_4a5547.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/Exter/13342/1774007774670/titan-grey_3c3c40.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/Exter/13342/1774007774670/ranger-khaki-with-black-roof_566451.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/Exter/13342/1774007774670/golden-bronze_776d64.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/Exter/13342/1774007774670/titanium-black_1a1a1a.jpg"
+    ]
+  }
+}

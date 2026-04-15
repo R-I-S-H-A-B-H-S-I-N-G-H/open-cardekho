@@ -1,0 +1,49 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/te/bmw/3-series-long-wheelbase/pictures",
+  "generatedAt": "2026-04-15T12:20:03.340Z",
+  "summary": {
+    "exterior": 6,
+    "interior": 20,
+    "colors": 4,
+    "total": 30
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1762776117917/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739791083/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739791083/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739791083/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739791083/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739791083/grille-97.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739831634/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739831634/rear-view-mirror-courtesy-lamps-64.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739831634/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739831634/steering-controls-138.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739831634/configuration-selector-knob-140.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739831634/knob-selector-184.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739831634/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739831634/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739831634/upholstery-details-135.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739831634/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739831634/glovebox-(closed)-129.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739831634/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739831634/speakers-58.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739831634/front-air-vents-144.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739831634/rear-air-vents-86.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739831634/sun-roof-moon-roof-81.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739831634/ignition-start-stop-button-142.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739831634/door-controls-40.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739831634/ambient-lighting-view-181.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/3-Series-Long-Wheelbase/12431/1740739831634/interior-image-207.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/3-Series-Gran-Limousine/9536/1674562251025/224_Carbon-Black_1c212d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/3-Series-Gran-Limousine/11718/BMW-3-Series-Gran-Limousine-330Li-M-Sport-Pro/1721704868922/223_Mineral-White_cdcdcb.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/3-Series-Gran-Limousine/9536/1674562251025/222_Portimao-Blue_233465.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/3-Series-Gran-Limousine/9536/1674562251025/221_Skyscraper-metallic_7f8588.jpg"
+    ]
+  }
+}

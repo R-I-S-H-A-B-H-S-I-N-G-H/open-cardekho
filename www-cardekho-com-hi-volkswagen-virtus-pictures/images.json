@@ -1,0 +1,51 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/hi/volkswagen/virtus/pictures",
+  "generatedAt": "2026-04-15T12:09:15.371Z",
+  "summary": {
+    "exterior": 11,
+    "interior": 13,
+    "colors": 8,
+    "total": 32
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volkswagen/Virtus/10617/1755846730435/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volkswagen/Virtus/10619/1722405056835/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volkswagen/Virtus/10619/1722405056835/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volkswagen/Virtus/10617/1739939470391/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volkswagen/Virtus/10619/1722405056835/exterior-image-167.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volkswagen/Virtus/10617/1739939470391/exterior-image-168.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volkswagen/Virtus/10619/1722405056835/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volkswagen/Virtus/10619/1722405056835/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volkswagen/Virtus/10619/1722405056835/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volkswagen/Virtus/10619/1722405056835/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Volkswagen/Virtus/10619/1722405056835/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volkswagen/Virtus/10619/1722404949982/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volkswagen/Virtus/10619/1722404949982/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volkswagen/Virtus/10619/1722404949982/recessed-steering-controls-139.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volkswagen/Virtus/10619/1722404949982/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volkswagen/Virtus/10618/1749647442008/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volkswagen/Virtus/10619/1722404949982/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volkswagen/Virtus/10619/1722404949982/rear-arm-rest-close-view-194.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volkswagen/Virtus/10619/1722404949982/boot-(open)-122.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volkswagen/Virtus/10619/1722404949982/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volkswagen/Virtus/10619/1722404949982/sun-roof-moon-roof-81.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volkswagen/Virtus/10619/1722404949982/ignition-start-stop-button-142.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volkswagen/Virtus/10619/1722404949982/wireless-charging-pad-206.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Volkswagen/Virtus/10619/1722404949982/airbags-94.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Volkswagen/Virtus/10624/1690629923736/224_lava-blue_00222e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Volkswagen/Virtus/10617/1739606213770/carbon-steel-gray-matee.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Volkswagen/Virtus/10624/1690629923736/226_rising-blue-metallic_032c4a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Volkswagen/Virtus/10624/1690629923736/222_carbon-steel-grey_080908.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Volkswagen/Virtus/10619/1702622200158/Deep-Black-Pearl_0a0a0a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Volkswagen/Virtus/10624/1690629923736/227_reflex-silver_080908.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Volkswagen/Virtus/10624/1690629923736/223_candy-white_eff2ef.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Volkswagen/Virtus/10624/1690629923736/221_wild-cherry-red_480311.jpg"
+    ]
+  }
+}

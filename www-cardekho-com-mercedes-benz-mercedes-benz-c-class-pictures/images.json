@@ -1,0 +1,35 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/Mercedes-Benz/Mercedes-Benz_C-Class/pictures",
+  "generatedAt": "2026-04-15T12:06:16.420Z",
+  "summary": {
+    "exterior": 12,
+    "interior": 0,
+    "colors": 5,
+    "total": 17
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/C-Class/10858/1774342866770/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/C-Class/10858/1774342626058/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/C-Class/10858/1774342626058/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/C-Class/10858/1774342626058/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/C-Class/10858/1774342626058/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/C-Class/10858/1774342626058/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/C-Class/10858/1774342626058/front-right-view-120.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/C-Class/10858/1774342626058/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/C-Class/10858/1774342626058/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/C-Class/10858/1774342626058/door-handle-45.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/C-Class/10858/1774342626058/exhaust-pipe-76.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/C-Class/10858/1774342626058/taillight-44.jpg"
+    ],
+    "interior": [],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/C-Class/10858/1774342804871/Selenite-Grey_5c6062.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/C-Class/10858/1774342804871/High-tech-Silver_a0a7ae.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/C-Class/10858/1774342804871/Sodalite-Blue_384458.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/C-Class/10858/1774342804871/MANUFAKTUR-Opalite-White_ccced0.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/C-Class/10858/1774342804871/Obsidian-Black_202020.jpg"
+    ]
+  }
+}

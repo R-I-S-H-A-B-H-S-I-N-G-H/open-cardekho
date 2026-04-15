@@ -1,0 +1,36 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/te/land-rover/range-rover-evoque/pictures",
+  "generatedAt": "2026-04-15T12:20:53.871Z",
+  "summary": {
+    "exterior": 5,
+    "interior": 8,
+    "colors": 4,
+    "total": 17
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Range-Rover-Evoque/12549/1767783202589/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Range-Rover-Evoque/12549/1745923709605/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Range-Rover-Evoque/12549/1745923709605/side-view-(right)-38.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Range-Rover-Evoque/12549/1745923709605/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Range-Rover-Evoque/12549/1745923709605/wheel-42.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Land-Rover/Range-Rover-Evoque/12549/1745923674241/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Land-Rover/Range-Rover-Evoque/12549/1745923674241/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Land-Rover/Range-Rover-Evoque/12549/1745923674241/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Land-Rover/Range-Rover-Evoque/12549/1745923674241/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Land-Rover/Range-Rover-Evoque/12549/1745923674241/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Land-Rover/Range-Rover-Evoque/12549/1745923674241/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Land-Rover/Range-Rover-Evoque/12549/1745923674241/center-console-55.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Land-Rover/Range-Rover-Evoque/12549/1745923674241/glovebox-(closed)-129.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Range-Rover-Evoque/12549/1764159607575/221_Carpathian-Grey_303030.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Range-Rover-Evoque/12549/1764159607575/224_Fuji-White_d1d1cf.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Range-Rover-Evoque/12549/1764159607575/223_Santorini-Black_191919.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Range-Rover-Evoque/12549/1764159607575/222_Tribeca-Blue_38474d.jpg"
+    ]
+  }
+}

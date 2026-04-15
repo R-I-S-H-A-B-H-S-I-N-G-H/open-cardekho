@@ -1,0 +1,51 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/te/tata/curvv/pictures",
+  "generatedAt": "2026-04-15T12:22:16.726Z",
+  "summary": {
+    "exterior": 18,
+    "interior": 7,
+    "colors": 7,
+    "total": 32
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Curvv/9578/1755865151865/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Curvv/9578/1723033064164/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Curvv/9578/1723033064164/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Curvv/9578/1723033064164/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Curvv/9578/1723033064164/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Curvv/11891/1743830395219/exterior-image-167.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Curvv/11891/1743830395219/exterior-image-168.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Curvv/11891/1739603359599/exterior-image-169.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Curvv/9578/1723033064164/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Curvv/9578/1723033064164/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Curvv/9578/1723033064164/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Curvv/9578/1723033064164/antenna-80.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Curvv/9578/1723033064164/taillight-44.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Curvv/9578/1723033064164/front-grill---logo-98.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Curvv/11891/1743830395219/rear-parking-sensors-top-view-156.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Curvv/9578/1723033064164/open-trunk-49.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Curvv/9578/1723033064164/parking-camera-display-136.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Curvv/9578/1723033064164/sun-roof-moon-roof-81.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Curvv/9578/1723033187849/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Curvv/9578/1723033187849/knob-selector-184.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Curvv/9578/1723033187849/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Curvv/9578/1723033187849/wireless-charging-pad-206.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Curvv/9578/1723033187849/airbags-94.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Curvv/11891/1743830455792/interior-image-207.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Curvv/11891/1743830455792/interior-image-208.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Tata/Curvv/9578/1760075610188/Pure-Grey-with-Dual-Tone_a4a4a4.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Tata/Curvv/9578/1760075610188/Nitro-Crimson-with-Dual-Tone_990c34.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Tata/Curvv/9578/1760075610188/Pristine-White-with-Dual-Tone_d9d9d9.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Tata/Curvv/9578/1760075610188/Gold-Essence-with-Dual-Tone_a4887a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Tata/Curvv/9578/1760075610188/Opera-Blue-with-Dual-Tone_27367a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Tata/Curvv/9578/1760075610188/Flame-Red-with-Dual-tone_ba1b1b.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Tata/Curvv/9578/1760075610188/Daytona-Grey_8a8987.jpg"
+    ]
+  }
+}

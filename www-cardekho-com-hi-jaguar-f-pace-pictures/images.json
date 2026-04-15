@@ -1,0 +1,34 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/hi/jaguar/f-pace/pictures",
+  "generatedAt": "2026-04-15T12:07:44.121Z",
+  "summary": {
+    "exterior": 4,
+    "interior": 7,
+    "colors": 4,
+    "total": 15
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jaguar/F-Pace/10644/1755774688332/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jaguar/F-Pace/10644/1750059519742/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jaguar/F-Pace/10644/1690012005728/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jaguar/F-Pace/10644/1690012005728/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jaguar/F-Pace/10644/1690011966066/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jaguar/F-Pace/10644/1690011966066/upholstery-details-135.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jaguar/F-Pace/10644/1690011966066/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jaguar/F-Pace/10644/1690011966066/interior-image-207.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jaguar/F-Pace/10644/1750059572078/interior-image-208.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jaguar/F-Pace/10644/1750059728134/interior-image-209.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jaguar/F-Pace/10644/1690011966066/interior-image-210.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Jaguar/F-Pace/8449/1675426445043/221_portofino-blue_343841.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Jaguar/F-Pace/8449/1675426445043/222_eiger-gray_7b7c81.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Jaguar/F-Pace/8449/1675426445043/223_santroini-black_0f0f0f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Jaguar/F-Pace/8449/1675426445043/224_fuji-white_e3e3e1.jpg"
+    ]
+  }
+}

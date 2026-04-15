@@ -1,0 +1,52 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/lotus/emira/pictures",
+  "generatedAt": "2026-04-15T12:12:43.991Z",
+  "summary": {
+    "exterior": 13,
+    "interior": 7,
+    "colors": 13,
+    "total": 33
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lotus/Emira/11341/1769506242684/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lotus/Emira/11341/1699519775641/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lotus/Emira/11341/1699519775641/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lotus/Emira/11341/1699519775641/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lotus/Emira/11341/1750053873280/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lotus/Emira/11341/1699519775641/top-view-117.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lotus/Emira/11341/1750053873280/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lotus/Emira/11341/1699519775641/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lotus/Emira/11341/1699519775641/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lotus/Emira/11341/1699519775641/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lotus/Emira/11341/1699519775641/exhaust-pipe-76.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lotus/Emira/11341/1699519775641/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lotus/Emira/11341/1699519775641/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lotus/Emira/11341/1699519692225/right-corner-front-view-137.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lotus/Emira/11341/1699519692225/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lotus/Emira/11341/1699519692225/steering-controls-138.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lotus/Emira/11341/1699519692225/configuration-selector-knob-140.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lotus/Emira/11341/1699519692225/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lotus/Emira/11341/1699519692225/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lotus/Emira/11341/1699519692225/infotainment-system-main-menu-183.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Lotus/Emira/11341/1738153300045/Dark-Verdant-(Green)_15222b.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lotus/Emira/11341/1738153300045/Magma-Red_491521.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lotus/Emira/11341/1738153300045/Cosmos-Black_191e24.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lotus/Emira/11341/1738153300045/Nimbus-Grey_4c5660.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lotus/Emira/11341/1738153300045/Atlantis-Blue_162449.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lotus/Emira/11341/1738153300045/Hethel-Yellow_cd8e03.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lotus/Emira/11341/1738153300045/Osmium-Silver_555f69.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lotus/Emira/11341/1738153300045/Shadow-Grey_29323b.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lotus/Emira/11341/1738153300045/Zinc-Grey_565f66.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lotus/Emira/11341/1738153300045/Meridian-Blue_131f2f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lotus/Emira/11341/1738153300045/Vivid-Red_76171d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lotus/Emira/11341/1738153300045/Seneca-Blue_07497b.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lotus/Emira/11341/1738153300045/Mist-White_a0a9a8.jpg"
+    ]
+  }
+}

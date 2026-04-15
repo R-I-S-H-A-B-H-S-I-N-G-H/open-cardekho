@@ -1,0 +1,36 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ta/strom-motors/r3/pictures",
+  "generatedAt": "2026-04-15T12:19:04.738Z",
+  "summary": {
+    "exterior": 9,
+    "interior": 4,
+    "colors": 4,
+    "total": 17
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Strom-Motors/R3/8412/1769503935328/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Strom-Motors/R3/8412/1615967980998/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Strom-Motors/R3/8412/1615967980998/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Strom-Motors/R3/8412/1750228894887/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Strom-Motors/R3/8412/1750228894887/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Strom-Motors/R3/8412/1750228894887/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Strom-Motors/R3/8412/1750228894887/exterior-image-167.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Strom-Motors/R3/8412/1615967980998/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Strom-Motors/R3/8412/1615967980998/side-mirror-(body)-93.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Strom-Motors/R3/8412/1615968040825/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Strom-Motors/R3/8412/1615968040825/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Strom-Motors/R3/8412/1615968040825/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Strom-Motors/R3/8412/1615968040825/interior-image-207.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Strom-Motors/R3/8412/1615968099081/224_white-with-black-roof_ececec.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Strom-Motors/R3/8412/1615968099081/223_red-with-white-roof_ff4659.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Strom-Motors/R3/8412/1615968099081/221_silver-with-yellow-roof_acacac.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Strom-Motors/R3/8412/1615968099081/222_blue-with-white-roof_3dd4f2.jpg"
+    ]
+  }
+}

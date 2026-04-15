@@ -1,0 +1,52 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/hi/isuzu/v-cross/pictures",
+  "generatedAt": "2026-04-15T12:07:43.629Z",
+  "summary": {
+    "exterior": 16,
+    "interior": 10,
+    "colors": 7,
+    "total": 33
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/V-Cross/9893/1771917718997/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/V-Cross/9893/1771917718997/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/V-Cross/9893/1771917718997/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/V-Cross/9893/1771917718997/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/V-Cross/9893/1771917718997/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/V-Cross/9893/1771917718997/exterior-image-168.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/V-Cross/9893/1771917718997/front-bumper-222.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/V-Cross/9893/1771917718997/front-wiper-96.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/V-Cross/9893/1771917718997/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/V-Cross/9893/1771917718997/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/V-Cross/9893/1771917718997/side-step-231.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/V-Cross/9893/1771917718997/roof-rails-124.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/V-Cross/9893/1771917718997/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/V-Cross/9893/1771917718997/front-fog-lamp-41.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/V-Cross/9893/1771917718997/front-grill---logo-98.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/V-Cross/9893/1771917718997/hill-assist-161.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Isuzu/V-Cross/9893/1771917780726/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Isuzu/V-Cross/9893/1771917780726/right-corner-front-view-137.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Isuzu/V-Cross/9893/1771917780726/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Isuzu/V-Cross/9893/1771917780726/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Isuzu/V-Cross/9893/1771917780726/front-armrest-185.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Isuzu/V-Cross/9893/1771917780726/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Isuzu/V-Cross/9893/1771917780726/apple-carplay-(wired-wireless)-284.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Isuzu/V-Cross/9893/1771917780726/parking-camera-display-136.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Isuzu/V-Cross/9893/1771917780726/ignition-start-stop-button-142.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Isuzu/V-Cross/9893/1771917780726/child-seat-201.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Isuzu/V-Cross/9893/1771917832004/Galena-Grey_737373.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Isuzu/V-Cross/9893/1771917832004/Splash-White_f5f5f5.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Isuzu/V-Cross/9893/1771917832004/Nautilus-Blue_1d3347.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Isuzu/V-Cross/9893/1771917832004/Red-Spinel-Mica_ff0808.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Isuzu/V-Cross/9893/1771917832004/Black-Mica_000000.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Isuzu/V-Cross/9893/1771917832004/Silver-Metallic_9a9a9a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Isuzu/V-Cross/9893/1771917832004/Silky-White-Pearl_f0f0f0.jpg"
+    ]
+  }
+}

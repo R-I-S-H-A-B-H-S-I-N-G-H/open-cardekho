@@ -1,0 +1,51 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/jeep/meridian/pictures",
+  "generatedAt": "2026-04-15T12:09:32.754Z",
+  "summary": {
+    "exterior": 14,
+    "interior": 10,
+    "colors": 8,
+    "total": 32
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jeep/Meridian/9906/1767782381289/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jeep/Meridian/12180/1729593179229/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jeep/Meridian/12180/1729593179229/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jeep/Meridian/12180/1729593179229/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jeep/Meridian/12180/1729593179229/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jeep/Meridian/12180/1729593179229/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jeep/Meridian/12180/1729593179229/side-view-(right)-38.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jeep/Meridian/12180/1729593179229/top-view-117.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jeep/Meridian/12180/1742799067196/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jeep/Meridian/12180/1729593179229/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jeep/Meridian/12180/1729593179229/door-handle-45.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jeep/Meridian/12180/1729593179229/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jeep/Meridian/12180/1729593179229/taillight-44.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jeep/Meridian/12180/1729593179229/rear-parking-sensors-top-view-156.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Meridian/12180/1729593233353/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Meridian/12180/1729593233353/rear-view-mirror-courtesy-lamps-64.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Meridian/12180/1729593233353/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Meridian/12180/1729593233353/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Meridian/12180/1729593233353/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Meridian/12180/1729593233353/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Meridian/12180/1729593233353/front-armrest-185.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Meridian/12180/1729593233353/glovebox-(closed)-129.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Meridian/12180/1729593233353/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Meridian/12180/1729593233353/grab-handle-85.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Jeep/Meridian/9906/1762252878062/Galaxy-Blue_132137.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Jeep/Meridian/9906/1762252878062/Pearl-White_d4d4d4.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Jeep/Meridian/9906/1762252878062/Brilliant-Black_0d0d17.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Jeep/Meridian/9906/1762252878062/Minimal-Grey_5f5f61.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Jeep/Meridian/9906/1762252878062/Techno-Metallic-Green_122425.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Jeep/Meridian/9906/1762252878062/Longitude_Red_75000f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Jeep/Meridian/9906/1762252878062/Silvery-Moon_878586.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Jeep/Meridian/9906/1762252878062/Magnesio-Grey_404445.jpg"
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ta/hyundai/prime-hb/pictures",
+  "generatedAt": "2026-04-15T12:17:38.464Z",
+  "summary": {
+    "exterior": 1,
+    "interior": 0,
+    "colors": 0,
+    "total": 1
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Prime-HB/13173/1767101740320/front-left-side-47.jpg"
+    ],
+    "interior": [],
+    "colors": []
+  }
+}

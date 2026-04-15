@@ -1,0 +1,42 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/kn/mercedes-benz/amg-gt-4-door-coupe/pictures",
+  "generatedAt": "2026-04-15T12:11:34.021Z",
+  "summary": {
+    "exterior": 7,
+    "interior": 11,
+    "colors": 5,
+    "total": 23
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-4-Door-Coupe/9792/1769679914036/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-4-Door-Coupe/9792/1681201395108/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-4-Door-Coupe/9792/1681201395108/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-4-Door-Coupe/9792/1681201395108/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-4-Door-Coupe/9792/1681201395108/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-4-Door-Coupe/9792/1681201395108/exhaust-pipe-76.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-4-Door-Coupe/9792/1681201395108/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-4-Door-Coupe/9792/1681201483574/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-4-Door-Coupe/9792/1681201483574/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-4-Door-Coupe/9792/1681201483574/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-4-Door-Coupe/9792/1681201483574/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-4-Door-Coupe/9792/1681201483574/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-4-Door-Coupe/9792/1681201483574/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-4-Door-Coupe/9792/1681201483574/interior-image-207.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-4-Door-Coupe/9792/1681201483574/interior-image-208.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-4-Door-Coupe/9792/1681201483574/interior-image-209.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-4-Door-Coupe/9792/1681201483574/interior-image-210.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-4-Door-Coupe/9792/1681201483574/interior-image-211.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/AMG-GT-4-Door-Coupe/9792/1700734431257/spectral-blue_32649f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/AMG-GT-4-Door-Coupe/9792/1700734431257/high-tech-silver_9c9ca8.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/AMG-GT-4-Door-Coupe/9792/1700734431257/polar-white_a5a4aa.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/AMG-GT-4-Door-Coupe/9792/1700734431257/GRAPHITE-GREY---METALLIC-PAINT_3b3e47.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/AMG-GT-4-Door-Coupe/9792/1700734431257/obsidian-black_08070c.jpg"
+    ]
+  }
+}

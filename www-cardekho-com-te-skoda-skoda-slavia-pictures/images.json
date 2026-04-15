@@ -1,0 +1,50 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/te/Skoda/Skoda_Slavia/pictures",
+  "generatedAt": "2026-04-15T12:19:48.900Z",
+  "summary": {
+    "exterior": 14,
+    "interior": 7,
+    "colors": 10,
+    "total": 31
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Skoda/Slavia/11810/1762938173534/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Skoda/Slavia/11810/1749703595725/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Skoda/Slavia/11810/1749703595725/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Skoda/Slavia/11810/1749703595725/exterior-image-167.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Skoda/Slavia/11810/1749703595725/exterior-image-168.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Skoda/Slavia/11810/1749703595725/exterior-image-169.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Skoda/Slavia/11810/1749703595725/exterior-image-170.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Skoda/Slavia/11810/1749703595725/exterior-image-171.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Skoda/Slavia/11810/1749703595725/exterior-image-172.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Skoda/Slavia/11810/1749703595725/exterior-image-173.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Skoda/Slavia/11811/1718796222425/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Skoda/Slavia/11811/1718796222425/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Skoda/Slavia/11811/1718796222425/taillight-44.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Skoda/Slavia/11811/1718796222425/sun-roof-moon-roof-81.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Skoda/Slavia/11810/1718796298770/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Skoda/Slavia/11810/1718796298770/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Skoda/Slavia/11810/1718796298770/seat-adjustments-control-65.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Skoda/Slavia/11810/1749704105297/rear-seats-(turned-over)-115.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Skoda/Slavia/11810/1718796298770/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Skoda/Slavia/11810/1718796298770/sun-roof-moon-roof-81.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Skoda/Slavia/11810/1718796298770/floor-mat-199.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Skoda/Slavia/11810/1751874427447/Brilliant-Silver_989d97.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Skoda/Slavia/11810/1751874427447/Lava-Blue_002337.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Skoda/Slavia/11810/1751874427447/Lava-Blue-Dual-Tone_002337.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Skoda/Slavia/11810/1751874427447/Carbon-Steel_4c4648.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Skoda/Slavia/11810/1751874427447/Candy-White-Dual-Tone_ece9e8.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Skoda/Slavia/11810/1751874427447/Deep-Black_161616.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Skoda/Slavia/11810/1751874427447/Brilliant-Silver-Dual-Tone_989d97.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Skoda/Slavia/11810/1751874427447/Carbon-Steel-Matte_484647.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Skoda/Slavia/11810/1751874427447/Candy-White_ece9e8.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Skoda/Slavia/11811/1771914996349/Cherry-Red_ce0900.jpg"
+    ]
+  }
+}

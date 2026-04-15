@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Car Image Gallery</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body { font-family: Arial, sans-serif; margin: 0; padding: 24px; background: #111; color: #f2f2f2; }
+    h1, h2 { margin: 0 0 12px; }
+    .meta { margin: 8px 0 24px; color: #cfcfcf; }
+    .section { margin-bottom: 28px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+    .card { background: #1c1c1c; border: 1px solid #2b2b2b; border-radius: 10px; overflow: hidden; }
+    .card img { width: 100%; height: 170px; object-fit: cover; background: #000; display: block; }
+    .caption { padding: 8px 10px; font-size: 12px; color: #ddd; word-break: break-word; }
+    a { color: #8ec5ff; text-decoration: none; }
+    .error { color: #ff8f8f; }
+  </style>
+</head>
+<body>
+  <h1 id="title">Car Image Gallery</h1>
+  <p id="meta" class="meta">Loading...</p>
+
+  <div class="section">
+    <h2 id="extTitle">Exterior</h2>
+    <div id="exterior" class="grid"></div>
+  </div>
+
+  <div class="section">
+    <h2 id="intTitle">Interior</h2>
+    <div id="interior" class="grid"></div>
+  </div>
+
+  <div class="section">
+    <h2 id="colTitle">Colors</h2>
+    <div id="colors" class="grid"></div>
+  </div>
+
+  <script>
+    function fileNameFromUrl(url) {
+      try {
+        const clean = url.split('?')[0];
+        return clean.substring(clean.lastIndexOf('/') + 1);
+      } catch (_) {
+        return url;
+      }
+    }
+
+    function renderGrid(containerId, urls) {
+      const root = document.getElementById(containerId);
+      root.innerHTML = urls.map((url) => (
+        '<div class="card">' +
+          '<a href="' + url + '" target="_blank" rel="noreferrer">' +
+            '<img src="' + url + '" loading="lazy" alt="' + fileNameFromUrl(url) + '" />' +
+          '</a>' +
+          '<div class="caption">' + fileNameFromUrl(url) + '</div>' +
+        '</div>'
+      )).join('');
+    }
+
+    fetch('./images.json')
+      .then((r) => r.json())
+      .then((data) => {
+        document.getElementById('title').textContent = data.title || 'Car Image Gallery';
+        document.getElementById('meta').innerHTML =
+          'Source: <a href="' + data.sourceUrl + '" target="_blank" rel="noreferrer">' + data.sourceUrl + '</a>' +
+          '<br>Total: ' + data.summary.total + ' (' +
+          'Exterior ' + data.summary.exterior + ', Interior ' + data.summary.interior + ', Colors ' + data.summary.colors + ')';
+
+        document.getElementById('extTitle').textContent = 'Exterior (' + data.summary.exterior + ')';
+        document.getElementById('intTitle').textContent = 'Interior (' + data.summary.interior + ')';
+        document.getElementById('colTitle').textContent = 'Colors (' + data.summary.colors + ')';
+
+        renderGrid('exterior', data.images.exterior || []);
+        renderGrid('interior', data.images.interior || []);
+        renderGrid('colors', data.images.colors || []);
+      })
+      .catch((err) => {
+        document.getElementById('meta').innerHTML =
+          '<span class="error">Could not load images.json. Serve this folder over HTTP (for example: <code>python3 -m http.server</code>) and open gallery.html from that server URL.<br>Error: ' +
+          err.message + '</span>';
+      });
+  </script>
+</body>
+</html>

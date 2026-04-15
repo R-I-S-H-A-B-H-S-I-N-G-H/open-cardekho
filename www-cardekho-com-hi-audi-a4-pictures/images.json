@@ -1,0 +1,50 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/hi/audi/a4/pictures",
+  "generatedAt": "2026-04-15T12:07:05.359Z",
+  "summary": {
+    "exterior": 11,
+    "interior": 14,
+    "colors": 6,
+    "total": 31
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A4/10548/1757137106350/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A4/10548/1732257078935/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A4/10548/1732257078935/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A4/10548/1732257078935/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A4/10548/1732257078935/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A4/10548/1732257078935/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A4/10548/1732257078935/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A4/10548/1732257078935/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A4/10548/1732257078935/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A4/10548/1732257078935/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A4/10548/1732257078935/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A4/10548/1732257124660/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A4/10548/1732257124660/passenger-view-56.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A4/10548/1732257124660/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A4/10548/1732257124660/steering-controls-138.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A4/10548/1732257124660/recessed-steering-controls-139.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A4/10548/1732257124660/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A4/10548/1732257124660/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A4/10548/1732257124660/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A4/10548/1732257124660/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A4/10548/1732257124660/center-console-55.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A4/10548/1732257124660/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A4/10548/1732257124660/speakers-58.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A4/10548/1732257124660/ac-controls-151.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A4/10548/1732257124660/ignition-start-stop-button-142.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Audi/A4/10548/1689673922795/221_Tango-Red-Metallic_d2525a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Audi/A4/10548/1689673922795/224_Manhattan-Gray-Metallic_2a2f36.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Audi/A4/9321/1670914318806/222_Navarra-Blue-Metallic_091544.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Audi/A4/10548/1689673922795/223_Mythos-Black-Metallic_0c0c0c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Audi/A4/10548/1689673922795/225_Ibis-White_cdcdcf.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Audi/A4/10548/1689673922795/222_Navarra-Blue-Metallic_091544.jpg"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ta/mercedes-benz/e-class/pictures",
+  "generatedAt": "2026-04-15T12:18:36.196Z",
+  "summary": {
+    "exterior": 7,
+    "interior": 11,
+    "colors": 6,
+    "total": 24
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/E-Class/9790/1763471140336/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/E-Class/9790/1728652931654/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/E-Class/9790/1728652931654/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/E-Class/9790/1728652931654/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/E-Class/9790/1728652931654/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/E-Class/9790/1728652931654/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/E-Class/9790/1728652931654/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/E-Class/9790/1728652976329/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/E-Class/9790/1728652976329/right-corner-front-view-137.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/E-Class/9790/1728652976329/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/E-Class/9790/1728544957193/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/E-Class/9790/1728652976329/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/E-Class/9790/1728652976329/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/E-Class/9790/1728652976329/speakers-58.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/E-Class/9790/1728652976329/interior-image-207.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/E-Class/9790/1728652976329/interior-image-208.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/E-Class/9790/1728652976329/interior-image-209.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/E-Class/9790/1728652976329/interior-image-210.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/E-Class/9790/1757419744825/NAUTIK-BLUE---METALLIC-PAINT_181d29.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/E-Class/9790/1757419744825/VERDE-SILVER---METALLIC_435a55.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/E-Class/9790/1757419744825/OBSIDIAN-BLACK---METALLIC-PAINT_0f0f0f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/E-Class/9790/1757419744825/HIGH-TECH-SILVER---METALLIC-PAINT_888f91.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/E-Class/9790/1728545233130/224_Poler-white_b9b8bd.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/E-Class/9790/1757419744825/GRAPHITE-GREY---METALLIC-PAINT_30302e.jpg"
+    ]
+  }
+}

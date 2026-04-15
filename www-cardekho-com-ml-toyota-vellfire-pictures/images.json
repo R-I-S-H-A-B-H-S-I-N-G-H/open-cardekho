@@ -1,0 +1,42 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ml/toyota/vellfire/pictures",
+  "generatedAt": "2026-04-15T12:16:21.307Z",
+  "summary": {
+    "exterior": 10,
+    "interior": 10,
+    "colors": 3,
+    "total": 23
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Vellfire/10337/1755846282322/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Vellfire/10337/1715313437175/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Vellfire/10337/1715313437175/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Vellfire/10337/1749879912109/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Vellfire/10337/1749879912109/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Vellfire/10337/1715313437175/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Vellfire/10337/1715313437175/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Vellfire/10337/1715313437175/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Vellfire/10337/1715313437175/door-handle-45.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Vellfire/10337/1715313437175/front-grill---logo-98.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Vellfire/10337/1715313545819/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Vellfire/10337/1715313545819/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Vellfire/10337/1715313545819/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Vellfire/10337/1715313545819/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Vellfire/10337/1715313545819/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Vellfire/10337/1715313545819/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Vellfire/10337/1715313545819/rear-arm-rest-close-view-194.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Vellfire/10337/1715313545819/center-console-55.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Vellfire/10337/1715313545819/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Vellfire/10337/1715313545819/airbags-94.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Toyota/Vellfire/10337/1715314006644/222_new-vellfire-white_a0a2a6.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Toyota/Vellfire/10337/1715314006644/223_6c6b79.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Toyota/Vellfire/10337/1715314006644/221_black_0e0e0e.jpg"
+    ]
+  }
+}

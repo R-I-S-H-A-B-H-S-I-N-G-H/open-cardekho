@@ -1,0 +1,47 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/kn/tata/tiago-nrg/pictures",
+  "generatedAt": "2026-04-15T12:12:15.624Z",
+  "summary": {
+    "exterior": 12,
+    "interior": 12,
+    "colors": 4,
+    "total": 28
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tiago-NRG/10651/1755865961283/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tiago-NRG/10651/1774957258737/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tiago-NRG/10651/1736490826647/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tiago-NRG/10651/1736490826647/front-wiper-96.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tiago-NRG/10651/1736490826647/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tiago-NRG/10651/1736490826647/side-mirror-(glass)-92.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tiago-NRG/10651/1736490826647/antenna-80.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tiago-NRG/10651/1736490826647/rear-wiper-134.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tiago-NRG/10651/1736490826647/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tiago-NRG/10651/1736490826647/front-fog-lamp-41.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tiago-NRG/10651/1736490826647/taillight-44.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tiago-NRG/10651/1736490826647/abs-working-160.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tiago-NRG/10651/1736490868153/steering-controls-138.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tiago-NRG/10651/1736490868153/configuration-selector-knob-140.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tiago-NRG/10651/1736490868153/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tiago-NRG/10651/1736490868153/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tiago-NRG/10651/1736490868153/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tiago-NRG/10651/1736490868153/seat-adjustments-control-65.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tiago-NRG/10651/1736490868153/boot-(open)-122.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tiago-NRG/10651/1736490868153/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tiago-NRG/10651/1736490868153/parking-camera-display-136.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tiago-NRG/10651/1736490868153/ignition-start-stop-button-142.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tiago-NRG/10651/1736490868153/child-seat-201.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tiago-NRG/10651/1736490868153/interior-image-207.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Tata/Tiago-NRG/10651/1750942905648/Grassland-Beige_7f7963.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Tata/Tiago-NRG/10651/1750942905648/Polar-White_dbdbdb.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Tata/Tiago-NRG/10651/1750942905648/Supernova-Copper_7a453f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Tata/Tiago-NRG/10651/1750942905648/Daytona-Grey_575a63.jpg"
+    ]
+  }
+}

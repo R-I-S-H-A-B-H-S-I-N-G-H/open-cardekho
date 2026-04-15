@@ -1,0 +1,37 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ta/bmw/x5/pictures",
+  "generatedAt": "2026-04-15T12:17:16.112Z",
+  "summary": {
+    "exterior": 8,
+    "interior": 4,
+    "colors": 6,
+    "total": 18
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X5/10452/1762779994999/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X5/10490/1689853299825/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X5/10490/1689853299825/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X5/10490/1689853299825/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X5/10490/1689853299825/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X5/10490/1689853299825/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X5/10490/1689853299825/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X5/10490/1689853299825/exterior-image-165.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/X5/10490/1689853374371/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/X5/10490/1689853374371/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/X5/10490/1689853374371/sun-roof-moon-roof-81.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/X5/10490/1689853374371/ambient-lighting-view-181.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/X5/10490/1689853560153/226_Skyscraper-Grey-mebtallic_8c9295.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/X5/10490/1689853560153/224_Mineral-White-metallic_d0cecc.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/X5/10490/1689853560153/222_Individual-Tanzanite-Blue-metallic_05133c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/X5/10490/1689853560153/221_Dravit-Grey-metallic_8f8f8f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/X5/10490/1689853560153/225_Black-Sapphire-metallic_0d0d0d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/X5/10490/1689854248167/223_Ridge-Mountain-metallic_41666e.jpg"
+    ]
+  }
+}

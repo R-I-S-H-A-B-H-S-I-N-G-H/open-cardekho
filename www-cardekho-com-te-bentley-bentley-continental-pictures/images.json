@@ -1,0 +1,50 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/te/Bentley/Bentley_Continental/pictures",
+  "generatedAt": "2026-04-15T12:19:36.485Z",
+  "summary": {
+    "exterior": 5,
+    "interior": 8,
+    "colors": 18,
+    "total": 31
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Bentley/Continental/10473/1769060132454/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Bentley/Continental/7771/1676965640042/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Bentley/Continental/7771/1750058074963/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Bentley/Continental/7771/1750058074963/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Bentley/Continental/7771/1676965640042/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Bentley/Continental/7771/1676965589168/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Bentley/Continental/7771/1676965589168/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Bentley/Continental/7771/1676965589168/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Bentley/Continental/7771/1676965589168/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Bentley/Continental/7771/1676965589168/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Bentley/Continental/7771/1676965589168/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Bentley/Continental/7771/1750058123778/interior-image-207.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Bentley/Continental/7771/1750058123778/interior-image-208.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Continental/7771/1703822013796/Anthracite-Satin---by-Mulliner.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Continental/7771/1703823666575/Bronze_291815.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Continental/7771/1703822013796/Black-Crystal.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Continental/7771/1703822013796/Arctica-(Solid)---by-Mulliner.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Continental/7771/1703823666575/Camel---by-Mulliner_D2B089.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Continental/7771/1703822013796/Bentayga-Bronze_C99772.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Continental/7771/1703823666575/Burgundy.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Continental/7771/1703823666575/Cambrian-Grey.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Continental/7771/1703822013796/Beluga-(Solid).jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Continental/7771/1703822013796/Breeze---by-Mulliner.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Continental/7771/1703823666575/British-Racing-Green-4-(Solid)---by-Mulliner.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Continental/7771/1703822013796/Black-Sapphire.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Continental/7771/1703823666575/British-Racing-Green-4-Satin---by-Mulliner.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Continental/7771/1703822013796/Black-Velvet.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Continental/7771/1703822013796/Barnato-(Solid).jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Continental/7771/1703823666575/Candy-Red-Satin---by-Mulliner.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Continental/7771/1703822013796/Blue-Crystal.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Continental/7771/1703823666575/Brodgar_373531.jpg"
+    ]
+  }
+}

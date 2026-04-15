@@ -1,0 +1,39 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/Aston_Martin/Aston_Martin_DBS_Superleggera/pictures",
+  "generatedAt": "2026-04-15T11:58:17.035Z",
+  "summary": {
+    "exterior": 14,
+    "interior": 7,
+    "colors": 0,
+    "total": 21
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-DBS-Superleggera/6904/1556271600796/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-DBS-Superleggera/6904/1556269949670/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-DBS-Superleggera/6904/1556269949670/fornt-left-view-89.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-DBS-Superleggera/6904/1556269949670/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-DBS-Superleggera/6904/1556269949670/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-DBS-Superleggera/6904/1556269949670/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-DBS-Superleggera/6904/1556269949670/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-DBS-Superleggera/6904/1556269949670/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-DBS-Superleggera/6904/1556269949670/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-DBS-Superleggera/6904/1556269949670/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-DBS-Superleggera/6904/1556269949670/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-DBS-Superleggera/6904/1556269949670/side-mirror-(glass)-92.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-DBS-Superleggera/6904/1556269949670/exhaust-pipe-76.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-DBS-Superleggera/6904/1556269949670/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Aston-Martin/Aston-Martin-DBS-Superleggera/6904/1556270203275/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Aston-Martin/Aston-Martin-DBS-Superleggera/6904/1556270203275/passenger-view-56.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Aston-Martin/Aston-Martin-DBS-Superleggera/6904/1556270203275/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Aston-Martin/Aston-Martin-DBS-Superleggera/6904/1556270203275/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Aston-Martin/Aston-Martin-DBS-Superleggera/6904/1556270203275/upholstery-details-135.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Aston-Martin/Aston-Martin-DBS-Superleggera/6904/1556270203275/ac-controls-151.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Aston-Martin/Aston-Martin-DBS-Superleggera/6904/1556270203275/front-air-vents-144.jpg"
+    ],
+    "colors": []
+  }
+}

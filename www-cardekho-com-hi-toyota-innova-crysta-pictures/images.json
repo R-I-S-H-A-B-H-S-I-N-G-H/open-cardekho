@@ -1,0 +1,49 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/hi/toyota/innova-crysta/pictures",
+  "generatedAt": "2026-04-15T12:09:08.845Z",
+  "summary": {
+    "exterior": 9,
+    "interior": 16,
+    "colors": 5,
+    "total": 30
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Innova-Crysta/9608/1755846139274/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Innova-Crysta/9608/1774601654170/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Innova-Crysta/9612/1749729290040/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Innova-Crysta/9608/1774601654170/exterior-image-172.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Innova-Crysta/9612/1680599962805/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Innova-Crysta/9612/1680599962805/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Innova-Crysta/9612/1680599962805/side-mirror-(glass)-92.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Innova-Crysta/9612/1680599962805/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Innova-Crysta/9612/1680599962805/front-fog-lamp-41.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Innova-Crysta/9612/1680599876791/rear-view-mirror-courtesy-lamps-64.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Innova-Crysta/9612/1680599876791/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Innova-Crysta/9612/1680599876791/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Innova-Crysta/9612/1680599876791/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Innova-Crysta/9612/1680599876791/glovebox-130.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Innova-Crysta/9612/1680599876791/seats-(turned-over)-113.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Innova-Crysta/9612/1680599876791/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Innova-Crysta/9612/1680599876791/ignition-start-stop-button-142.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Innova-Crysta/9612/1680599876791/wireless-charging-pad-206.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Innova-Crysta/9612/1680599876791/airbags-94.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Innova-Crysta/9612/1749729239136/interior-image-207.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Innova-Crysta/9612/1749729239136/interior-image-208.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Innova-Crysta/9612/1741422274979/interior-image-209.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Innova-Crysta/9612/1741422274979/interior-image-210.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Innova-Crysta/9612/1741422274979/interior-image-211.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Innova-Crysta/9612/1741422274979/interior-image-212.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Toyota/Innova-Crysta/9612/1721031696987/222_silver_e5e5e5.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Toyota/Innova-Crysta/9612/1680600172230/223_white-pearl-crystal_dddddb.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Toyota/Innova-Crysta/9612/1680600172230/224_avant-garde-bronze_b1afa9.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Toyota/Innova-Crysta/9612/1680600172230/225_attitude-black_1f2022.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Toyota/Innova-Crysta/9612/1680600172230/221_super-white_e8e8e8.jpg"
+    ]
+  }
+}

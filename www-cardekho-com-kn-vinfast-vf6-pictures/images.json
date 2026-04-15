@@ -1,0 +1,39 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/kn/vinfast/vf6/pictures",
+  "generatedAt": "2026-04-15T12:12:27.559Z",
+  "summary": {
+    "exterior": 8,
+    "interior": 6,
+    "colors": 6,
+    "total": 20
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/VinFast/VF6/11252/1758112114064/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/VinFast/VF6/11252/1758111918429/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/VinFast/VF6/11252/1758111918429/exterior-image-172.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/VinFast/VF6/11252/1758111918429/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/VinFast/VF6/11252/1758111918429/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/VinFast/VF6/11252/1758111918429/door-handle-45.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/VinFast/VF6/11252/1758111918429/rear-fender-226.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/VinFast/VF6/11252/1758111918429/front-parking-sensor-248.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/VinFast/VF6/11252/1758111857198/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/VinFast/VF6/11252/1758111857198/front-seats-(passenger-view)-88.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/VinFast/VF6/11252/1758111857198/driver-seat-controls-272.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/VinFast/VF6/11252/1758111857198/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/VinFast/VF6/11252/1758111857198/front-air-vents-144.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/VinFast/VF6/11252/1758111857198/sun-roof-moon-roof-81.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/VinFast/VF6/11252/1754570755856/VF6_Crimson-Red_ff0000.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/VinFast/VF6/11252/1754570755856/VF6_Zenith-Grey_8f8f8f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/VinFast/VF6/11252/1754570755856/VF6_Urban-Mint_898e7d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/VinFast/VF6/11252/1754570755856/VF6_Jet-Black_000000.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/VinFast/VF6/11252/1754570755856/VF6_Desat-Silver_676767.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/VinFast/VF6/11252/1754570755856/VF6_Infinity-Blanc_f3f3f3.jpg"
+    ]
+  }
+}

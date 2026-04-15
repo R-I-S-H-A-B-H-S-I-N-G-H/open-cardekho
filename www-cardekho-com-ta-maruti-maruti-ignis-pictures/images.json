@@ -1,0 +1,46 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ta/Maruti/Maruti_Ignis/pictures",
+  "generatedAt": "2026-04-15T12:16:47.479Z",
+  "summary": {
+    "exterior": 10,
+    "interior": 7,
+    "colors": 10,
+    "total": 27
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Ignis/10318/1762858603393/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Ignis/10323/1687346444108/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Ignis/10323/1687346444108/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Ignis/10323/1687346444108/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Ignis/10323/1687346444108/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Ignis/10323/1687346444108/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Ignis/10318/1738298075884/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Ignis/10323/1687346444108/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Ignis/10323/1687346444108/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Ignis/10323/1687346444108/side-mirror-(body)-93.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Ignis/10323/1687346575651/steering-controls-138.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Ignis/10323/1687346575651/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Ignis/10323/1687346575651/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Ignis/10323/1687346575651/boot-(open)-122.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Ignis/10323/1687346575651/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Ignis/10323/1687346575651/ac-controls-151.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Ignis/10323/1687346575651/ignition-start-stop-button-142.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Ignis/10318/1760595161627/NEXA-Blue-with-Black-Roof_12234f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Ignis/10318/1760595161627/Glistening-Grey_191a1c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Ignis/10318/1760595161627/Pearl-Arctic-White_b1b2b4.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Ignis/10318/1760595161627/Lucent-Orange-with-Black-Roof_9d230e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Ignis/10318/1760595161627/NEXA-Blue-with-Silver-Roof_011633.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Ignis/10318/1760595161627/Lucent-Orange_a42009.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Ignis/10318/1760595161627/Silky-Silver_404143.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Ignis/10318/1760595161627/BLUISH-BLACK_07070f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Ignis/10318/1760595161627/Turquoise-Blue_04698b.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Ignis/10318/1760595161627/NEXA-Blue_08172a.jpg"
+    ]
+  }
+}

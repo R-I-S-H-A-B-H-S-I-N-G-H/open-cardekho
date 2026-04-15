@@ -1,0 +1,43 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/te/lamborghini/temerario/pictures",
+  "generatedAt": "2026-04-15T12:20:50.241Z",
+  "summary": {
+    "exterior": 8,
+    "interior": 2,
+    "colors": 14,
+    "total": 24
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lamborghini/Temerario/12475/1769059319922/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lamborghini/Temerario/12475/1743680133465/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lamborghini/Temerario/12475/1743680133465/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lamborghini/Temerario/12475/1743680133465/top-view-117.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lamborghini/Temerario/12475/1743680133465/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lamborghini/Temerario/12475/1743680133465/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lamborghini/Temerario/12475/1743680133465/side-mirror-(glass)-92.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lamborghini/Temerario/12475/1743680133465/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lamborghini/Temerario/12475/1743680170584/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lamborghini/Temerario/12475/1743680170584/steering-wheel-54.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Lamborghini/Temerario/12475/1747377104284/Giallo-Inti_ecbe39.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lamborghini/Temerario/12475/1747377104284/Blu-Astraeus_00194f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lamborghini/Temerario/12475/1747377104284/Grigio-Nimbus_9d9ea2.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lamborghini/Temerario/12475/1747377104284/Verde-Mantis_457611.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lamborghini/Temerario/12475/1747377104284/Giallo-Auge_ffc21b.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lamborghini/Temerario/12475/1747377104284/Verde-Lares_36433e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lamborghini/Temerario/12475/1747377104284/Bianco-Monocerus_d9d9d9.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lamborghini/Temerario/12475/1747377104284/Bianco-Icarus_c6c7c8.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lamborghini/Temerario/12475/1747377104284/Arancio-Borealis_fb7a08.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lamborghini/Temerario/12475/1747377104284/Marrone-Alcestis_1e1306.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lamborghini/Temerario/12475/1747377104284/Nero-Helene_464746.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lamborghini/Temerario/12475/1747377104284/Rosso-Mars_93020b.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lamborghini/Temerario/12475/1747377104284/Nero-Noctis_000000.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lamborghini/Temerario/12475/1747377104284/Blu-Eleos_2169d0.jpg"
+    ]
+  }
+}

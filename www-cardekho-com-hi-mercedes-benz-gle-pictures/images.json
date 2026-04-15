@@ -1,0 +1,42 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/hi/mercedes-benz/gle/pictures",
+  "generatedAt": "2026-04-15T12:08:33.851Z",
+  "summary": {
+    "exterior": 10,
+    "interior": 8,
+    "colors": 5,
+    "total": 23
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/GLE/11332/1763535294500/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/GLE/11927/1724843429681/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/GLE/11927/1724843429681/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/GLE/11927/1724843429681/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/GLE/11927/1724843429681/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/GLE/11927/1724843429681/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/GLE/11927/1724843429681/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/GLE/11927/1724843429681/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/GLE/11927/1724843429681/taillight-44.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/GLE/11927/1724843429681/sun-roof-moon-roof-81.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/GLE/11927/1724843376602/engine-50.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/GLE/11927/1724843376602/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/GLE/11927/1724843376602/right-corner-front-view-137.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/GLE/11927/1724843376602/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/GLE/11927/1724843376602/speakers-58.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/GLE/11927/1724843376602/wireless-charging-pad-206.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/GLE/11927/1724843376602/interior-image-207.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/GLE/11927/1724843376602/interior-image-208.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/GLE/11276/1700629069831/AMG-Grey_707a7d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/GLE/11276/1700629069831/AMG-White_-ffffff.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/GLE/11276/1700629069831/amg_line_high_tech_silver_91a2ac.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/GLE/11276/1700629069831/AMG-Blue_2c445c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/GLE/11276/1700629069831/AMG-Black_-191a1f.jpg"
+    ]
+  }
+}

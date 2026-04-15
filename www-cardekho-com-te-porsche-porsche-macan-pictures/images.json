@@ -1,0 +1,44 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/te/Porsche/Porsche_Macan/pictures",
+  "generatedAt": "2026-04-15T12:19:46.909Z",
+  "summary": {
+    "exterior": 9,
+    "interior": 4,
+    "colors": 12,
+    "total": 25
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Porsche/Macan/10973/1769058316029/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Porsche/Macan/10973/1752478013186/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Porsche/Macan/10973/1752478013186/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Porsche/Macan/10973/1752478013186/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Porsche/Macan/10973/1752478013186/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Porsche/Macan/10973/1752478013186/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Porsche/Macan/10973/1752478013186/exterior-image-167.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Porsche/Macan/10973/1752478013186/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Porsche/Macan/10973/1752478013186/wheel-42.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Porsche/Macan/10973/1752478173856/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Porsche/Macan/10973/1752478173856/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Porsche/Macan/10973/1752478173856/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Porsche/Macan/10973/1752478173856/seat-adjustments-control-65.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Porsche/Macan/10974/1690871638238/225_silver_f7fcff.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Porsche/Macan/10974/1690871638238/229_white_eaebed.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Porsche/Macan/10974/1690871638238/228_blue_0b1f5e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Porsche/Macan/10974/1690871638238/227_burgudy_47353f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Porsche/Macan/10974/1690871638238/231_stone-black_151822.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Porsche/Macan/10974/1690871638238/223_ruby-red_a81229.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Porsche/Macan/10974/1690871638238/222_light-gray_c5c6ca.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Porsche/Macan/10974/1690871638238/226_machine-gray_3f3d3e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Porsche/Macan/10974/1690871638238/232_pure-white_e9eaec.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Porsche/Macan/10974/1690871638238/224_dark-blue_0e1326.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Porsche/Macan/10974/1690871638238/230_black_20232a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Porsche/Macan/10974/1690871638238/221_orange_c03b21.jpg"
+    ]
+  }
+}

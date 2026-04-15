@@ -1,0 +1,53 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ml/mercedes-benz/eqb/pictures",
+  "generatedAt": "2026-04-15T12:15:35.643Z",
+  "summary": {
+    "exterior": 15,
+    "interior": 12,
+    "colors": 7,
+    "total": 34
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQB/11834/1763471553252/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438690709/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438690709/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438690709/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438690709/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438690709/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438690709/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438690709/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438690709/side-mirror-(glass)-92.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438690709/door-handle-45.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438690709/gas-cap-(open)-77.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438690709/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438690709/taillight-44.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438690709/front-grill---logo-98.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438690709/rear-seats-(turned-over)-115.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438574879/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438574879/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438574879/steering-controls-138.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438574879/configuration-selector-knob-140.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438574879/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438574879/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438574879/seat-adjustments-control-65.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438574879/open-trunk-49.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438574879/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438574879/ac-controls-151.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438574879/front-air-vents-144.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQB/11835/1720438574879/interior-image-207.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/EQB/11835/1725340507100/spectral-blue_0a3d6c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/EQB/11835/1725340507100/HIGH-TECH-SILVER_a1a9b0.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/EQB/11835/1725340507100/designo-patagonia-red-metallic-BRIGHT_7e1e25.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/EQB/11835/1725340507100/cosmos-black-metallic_121416.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/EQB/11835/1725340507100/Polar-White_d7d9db.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/EQB/11835/1725340507100/mountain-grey-metallic_686b6a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/EQB/11835/1725340507100/designo-magno-mountain-grey_666868.jpg"
+    ]
+  }
+}

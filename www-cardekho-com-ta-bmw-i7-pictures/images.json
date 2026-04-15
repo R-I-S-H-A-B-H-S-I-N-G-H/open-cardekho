@@ -1,0 +1,47 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ta/bmw/i7/pictures",
+  "generatedAt": "2026-04-15T12:17:10.948Z",
+  "summary": {
+    "exterior": 9,
+    "interior": 10,
+    "colors": 9,
+    "total": 28
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/i7/11281/1762777364233/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/i7/11281/1752478507696/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/i7/11281/1752478507696/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/i7/11281/1752478507696/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/i7/11281/1752478507696/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/i7/11281/1752478507696/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/i7/11281/1752478507696/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/i7/11281/1752478507696/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/i7/11281/1752478507696/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/i7/11281/1752478751968/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/i7/11281/1752478751968/steering-controls-138.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/i7/11281/1752478751968/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/i7/11281/1752478751968/knob-selector-184.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/i7/11281/1752478751968/seat-adjustments-control-65.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/i7/11281/1752478751968/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/i7/11281/1752478751968/ambient-lighting-view-181.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/i7/11281/1752478751968/interior-image-207.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/i7/11281/1752478751968/interior-image-208.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/i7/11281/1752478751968/interior-image-209.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/i7/8972/1702883960309/Alpine-White_c6cbcf.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/i7/11281/1702874272274/223_BMW-Individual-Tanzanite-Blue-metallic_0b1845.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/i7/11281/1702874272274/226_Mineral-White-metallic_c8c8c8.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/i7/11281/1702874272274/225_Oxide-Grey-metallic_8b857c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/i7/11281/1702874272274/222_M-Brooklyn-Grey-metallic_b6b8ba.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/i7/11281/1702874272274/221_Carbon-Black-metallic_0f131b.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/i7/11281/1702874272274/224_BMW-Individual-Dravit-Grey-metallic_2a2e33.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/i7/11281/1702874272274/221_Aventurine-Red-metallic_59060d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/i7/8972/1702883960309/Black-Sapphire_1a1b1d.jpg"
+    ]
+  }
+}

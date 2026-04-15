@@ -1,0 +1,31 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/hi/maruti/ertiga-tour/pictures",
+  "generatedAt": "2026-04-15T12:08:13.750Z",
+  "summary": {
+    "exterior": 7,
+    "interior": 2,
+    "colors": 3,
+    "total": 12
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Ertiga-Tour/9617/1762858404297/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Ertiga-Tour/9617/1675053620256/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Ertiga-Tour/9617/1675053620256/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Ertiga-Tour/9617/1675053620256/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Ertiga-Tour/9617/1675053620256/antenna-80.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Ertiga-Tour/9617/1675053620256/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Ertiga-Tour/9617/1675053620256/front-fog-lamp-41.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Ertiga-Tour/9617/1675053685319/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Ertiga-Tour/9617/1675053685319/open-trunk-49.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Ertiga-Tour/9617/1675054178961/221_pearl-arctic-white-ffffff.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Ertiga-Tour/9617/1675054178961/223_pearl-midnight-black_000000.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Ertiga-Tour/9617/1675054178961/222_metallic-silky-silver_a09d9b.jpg"
+    ]
+  }
+}

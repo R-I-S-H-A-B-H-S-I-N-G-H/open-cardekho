@@ -1,0 +1,40 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/kn/Mini/Mini_Cooper_Convertible/pictures",
+  "generatedAt": "2026-04-15T12:09:52.993Z",
+  "summary": {
+    "exterior": 10,
+    "interior": 12,
+    "colors": 0,
+    "total": 22
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Cooper-Convertible/13122/1765541689610/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Cooper-Convertible/13122/1765541689610/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Cooper-Convertible/13122/1765541689610/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Cooper-Convertible/13122/1765541689610/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Cooper-Convertible/13122/1765541689610/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Cooper-Convertible/13122/1765541689610/front-right-view-120.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Cooper-Convertible/13122/1765541689610/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Cooper-Convertible/13122/1765541689610/top-view-117.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Cooper-Convertible/13122/1765541689610/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Cooper-Convertible/13122/1765541689610/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-Convertible/13122/1765541736608/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-Convertible/13122/1765541736608/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-Convertible/13122/1765541736608/horn-263.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-Convertible/13122/1765541736608/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-Convertible/13122/1765541736608/seats-(aerial-view)-53.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-Convertible/13122/1765541736608/rear-arm-rest-close-view-194.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-Convertible/13122/1765541736608/glovebox-(closed)-129.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-Convertible/13122/1765541736608/apple-carplay-(wired-wireless)-284.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-Convertible/13122/1765541736608/front-tweeters-286.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-Convertible/13122/1765541736608/ac-controls-151.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-Convertible/13122/1765541736608/front-passenger-ac-vent-291.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-Convertible/13122/1765541736608/pedals-82.jpg"
+    ],
+    "colors": []
+  }
+}

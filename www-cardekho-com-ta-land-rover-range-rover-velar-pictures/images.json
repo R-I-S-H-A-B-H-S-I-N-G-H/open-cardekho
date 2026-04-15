@@ -1,0 +1,42 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ta/land-rover/range-rover-velar/pictures",
+  "generatedAt": "2026-04-15T12:17:59.546Z",
+  "summary": {
+    "exterior": 9,
+    "interior": 8,
+    "colors": 6,
+    "total": 23
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Range-Rover-Velar/12767/1767783260921/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Range-Rover-Velar/12767/1758105499465/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Range-Rover-Velar/12767/1758105499465/side-view-(right)-38.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Range-Rover-Velar/12767/1758105499465/top-view-117.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Range-Rover-Velar/12767/1758105499465/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Range-Rover-Velar/12767/1758105499465/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Range-Rover-Velar/12767/1758105499465/door-handle-45.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Range-Rover-Velar/12767/1758105499465/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Range-Rover-Velar/12767/1758105499465/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Land-Rover/Range-Rover-Velar/12767/1758105583158/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Land-Rover/Range-Rover-Velar/12767/1758105583158/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Land-Rover/Range-Rover-Velar/12767/1758105583158/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Land-Rover/Range-Rover-Velar/12767/1758105583158/seats-(aerial-view)-53.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Land-Rover/Range-Rover-Velar/12767/1758105583158/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Land-Rover/Range-Rover-Velar/12767/1758105583158/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Land-Rover/Range-Rover-Velar/12767/1758105583158/center-console-55.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Land-Rover/Range-Rover-Velar/12767/1758105583158/glovebox-(closed)-129.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Range-Rover-Velar/12767/1764140333647/221_Batumi-Gold_fccb3e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Range-Rover-Velar/12767/1764140333647/222_Ostuni-Pearl-White_-e1e2e6.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Range-Rover-Velar/12767/1764140333647/226_Fuji-White_eeefec.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Range-Rover-Velar/12767/1764140333647/225_Santorini-Black_-141414.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Range-Rover-Velar/12767/1764140333647/223_Arroios-Grey_-99a0a6.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Range-Rover-Velar/12767/1764140333647/224_Varesine-Blue_-393e44.jpg"
+    ]
+  }
+}

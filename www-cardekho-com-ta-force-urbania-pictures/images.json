@@ -1,0 +1,37 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ta/force/urbania/pictures",
+  "generatedAt": "2026-04-15T12:17:28.933Z",
+  "summary": {
+    "exterior": 7,
+    "interior": 9,
+    "colors": 2,
+    "total": 18
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Force/Urbania/11849/1763466348855/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Force/Urbania/11851/1775801172985/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Force/Urbania/11851/1775801172985/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Force/Urbania/11849/Force-Urbania-3350WB-10Str/1721025381746/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Force/Urbania/11849/Force-Urbania-3350WB-10Str/1721025381746/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Force/Urbania/11849/Force-Urbania-3350WB-10Str/1721025381746/taillight-44.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Force/Urbania/11851/1775801172985/hill-assist-161.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Force/Urbania/11849/Force-Urbania-3350WB-10Str/1721025336193/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Force/Urbania/11849/Force-Urbania-3350WB-10Str/1721025336193/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Force/Urbania/11849/Force-Urbania-3350WB-10Str/1721025336193/steering-position-adjustments-141.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Force/Urbania/11849/Force-Urbania-3350WB-10Str/1721025336193/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Force/Urbania/11849/Force-Urbania-3350WB-10Str/1721025336193/seats-(aerial-view)-53.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Force/Urbania/11849/Force-Urbania-3350WB-10Str/1721025336193/seat-adjustments-control-65.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Force/Urbania/11849/Force-Urbania-3350WB-10Str/1721025336193/front-air-vents-144.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Force/Urbania/11849/Force-Urbania-3350WB-10Str/1721025336193/center-tunnel-with-attached-smartphone-123.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Force/Urbania/11849/Force-Urbania-3350WB-10Str/1721025336193/interior-image-207.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Force/Urbania/11850/Force-Urbania-3350WB-11Str/1721192002774/222_White_cdd5d5.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Force/Urbania/11849/1721042241113/221_Gray_414142.jpg"
+    ]
+  }
+}

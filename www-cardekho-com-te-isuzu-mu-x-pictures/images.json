@@ -1,0 +1,40 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/te/isuzu/mu-x/pictures",
+  "generatedAt": "2026-04-15T12:20:36.776Z",
+  "summary": {
+    "exterior": 10,
+    "interior": 5,
+    "colors": 6,
+    "total": 21
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/MU-X/9889/1770884795804/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/MU-X/9889/1681734066714/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/MU-X/9889/1750142181145/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/MU-X/9889/1750142181145/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/MU-X/9889/1681734066714/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/MU-X/9889/1681734066714/front-wiper-96.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/MU-X/9889/1681734066714/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/MU-X/9889/1681734066714/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/MU-X/9889/1681734066714/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/MU-X/9889/1681734066714/front-fog-lamp-41.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Isuzu/MU-X/9889/1681734009445/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Isuzu/MU-X/9889/1681734009445/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Isuzu/MU-X/9889/1681734009445/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Isuzu/MU-X/9889/1681734009445/airbags-94.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Isuzu/MU-X/9889/1750142230110/interior-image-207.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Isuzu/MU-X/9889/1682318534826/224_Galena-Grey_6b6e75.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Isuzu/MU-X/9889/1682318534826/221_Nautilus-blue_243346.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Isuzu/MU-X/9889/1682318534826/226_Red-Spinel-Mica_c00009.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Isuzu/MU-X/9889/1682318534826/223_Black-Mica_101312.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Isuzu/MU-X/9889/1682318534826/222_Silver-Metallic_616870.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Isuzu/MU-X/9889/1682318534826/225_Silky-White-Pearl_c2bebd.jpg"
+    ]
+  }
+}

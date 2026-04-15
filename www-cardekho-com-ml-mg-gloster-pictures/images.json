@@ -1,0 +1,67 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ml/mg/gloster/pictures",
+  "generatedAt": "2026-04-15T12:15:46.536Z",
+  "summary": {
+    "exterior": 18,
+    "interior": 26,
+    "colors": 4,
+    "total": 48
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Gloster/9294/1755844590260/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385754497/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385754497/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385754497/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Gloster/9294/1742471418165/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385754497/top-view-117.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Gloster/9294/1742471418165/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Gloster/9294/1742471418165/exterior-image-167.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385754497/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385754497/front-wiper-96.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Gloster/10189/MG-Gloster-Black-Strom-4x2-7Str/1719385895525/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385754497/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Gloster/10190/MG-Gloster-Black-Strom-4x4-6Str/1719385995971/door-handle-45.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385754497/rear-wiper-134.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385754497/exhaust-pipe-76.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385806458/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Gloster/10189/MG-Gloster-Black-Strom-4x2-7Str/1719385895525/front-fog-lamp-41.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385754497/front-grill---logo-98.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/9297/1709622451095/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/9297/1709622451095/rear-view-mirror-courtesy-lamps-64.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385166671/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385101412/steering-controls-138.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385101412/configuration-selector-knob-140.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/9297/1709622451095/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385101412/knob-selector-184.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/10190/MG-Gloster-Black-Strom-4x4-6Str/1719385428480/seats-(aerial-view)-53.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385166671/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385101412/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385101412/upholstery-details-135.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385101412/front-armrest-185.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/9297/1709622451095/cup-holders-(front)-66.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385101412/glovebox-(closed)-129.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/9296/1686730891326/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/9297/1709622451095/ac-controls-151.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385101412/front-air-vents-144.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/9297/1709622451095/sun-roof-moon-roof-81.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/10190/MG-Gloster-Black-Strom-4x4-6Str/1719385428480/door-controls-40.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385166671/pedals-82.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385101412/reading-lamps-84.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385101412/airbags-94.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/9297/1709622451095/ambient-lighting-view-181.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/10188/MG-Gloster-Black-Strom-4x2-6Str/1719385101412/grab-handle-85.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/9294/1742471498086/interior-image-207.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Gloster/9294/1742471498086/interior-image-209.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/MG/Gloster/9297/1709623129029/221_DEEP-GOLDEN_5b5153.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/MG/Gloster/9297/1709623129029/224_warm-white_ffffff.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/MG/Gloster/9297/1709623129029/222_metal-ash_3b4447.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/MG/Gloster/9297/1709623129029/223_metal-black_0a0a0a.jpg"
+    ]
+  }
+}

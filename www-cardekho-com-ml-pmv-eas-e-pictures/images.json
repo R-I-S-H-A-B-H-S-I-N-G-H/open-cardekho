@@ -1,0 +1,41 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ml/pmv/eas-e/pictures",
+  "generatedAt": "2026-04-15T12:15:53.026Z",
+  "summary": {
+    "exterior": 12,
+    "interior": 5,
+    "colors": 5,
+    "total": 22
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/PMV/EaS-E/9441/1769504274648/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/PMV/EaS-E/9441/1668584719993/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/PMV/EaS-E/9441/1668584719993/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/PMV/EaS-E/9441/1668584719993/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/PMV/EaS-E/9441/1668584719993/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/PMV/EaS-E/9441/1742617227255/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/PMV/EaS-E/9441/1742617227255/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/PMV/EaS-E/9441/1742617227255/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/PMV/EaS-E/9441/1742617227255/exterior-image-167.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/PMV/EaS-E/9441/1742617227255/exterior-image-168.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/PMV/EaS-E/9441/1668584719993/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/PMV/EaS-E/9441/1668584719993/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/PMV/EaS-E/9441/1668584667576/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/PMV/EaS-E/9441/1668584667576/configuration-selector-knob-140.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/PMV/EaS-E/9441/1668584667576/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/PMV/EaS-E/9441/1668584667576/interior-image-207.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/PMV/EaS-E/9441/1668584667576/interior-image-210.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/PMV/EaS-E/9441/1668939051297/221_red_9b2829.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/PMV/EaS-E/9441/1668939051297/225_silver_818284.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/PMV/EaS-E/9441/1668939051297/222_orange_ff7d29.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/PMV/EaS-E/9441/1668939051297/224_white_ffffff.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/PMV/EaS-E/9441/1668939051297/223_soft-gold_9d8869.jpg"
+    ]
+  }
+}

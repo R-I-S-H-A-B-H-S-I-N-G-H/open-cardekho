@@ -1,0 +1,37 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/te/ferrari/amalfi/pictures",
+  "generatedAt": "2026-04-15T12:20:20.598Z",
+  "summary": {
+    "exterior": 13,
+    "interior": 6,
+    "colors": 0,
+    "total": 19
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Amalfi/12723/1771939039199/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Amalfi/12723/1771938969166/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Amalfi/12723/1771938969166/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Amalfi/12723/1771938969166/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Amalfi/12723/1771938969166/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Amalfi/12723/1771938969166/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Amalfi/12723/1771938969166/front-right-view-120.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Amalfi/12723/1771938969166/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Amalfi/12723/1771938969166/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Amalfi/12723/1771938969166/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Amalfi/12723/1771938969166/exhaust-pipe-76.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Amalfi/12723/1771938969166/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Amalfi/12723/1771938969166/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/Amalfi/12723/1771939003435/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/Amalfi/12723/1771939003435/passenger-view-56.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/Amalfi/12723/1771939003435/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/Amalfi/12723/1771939003435/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/Amalfi/12723/1771939003435/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/Amalfi/12723/1771939003435/seat-headrest-200.jpg"
+    ],
+    "colors": []
+  }
+}

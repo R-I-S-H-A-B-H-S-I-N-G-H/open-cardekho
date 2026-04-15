@@ -1,0 +1,49 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/hyundai/grand-i10-nios/pictures",
+  "generatedAt": "2026-04-15T12:09:23.791Z",
+  "summary": {
+    "exterior": 11,
+    "interior": 10,
+    "colors": 9,
+    "total": 30
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Grand-i10-Nios/10088/1762430432997/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Grand-i10-Nios/10096/1684298344769/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Grand-i10-Nios/10096/1684298344769/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Grand-i10-Nios/10096/1684298344769/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Grand-i10-Nios/10096/1684298344769/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Grand-i10-Nios/10096/1684298344769/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Grand-i10-Nios/10096/1684298344769/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Grand-i10-Nios/10088/1739512983356/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Grand-i10-Nios/10096/1684298344769/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Grand-i10-Nios/10096/1684298344769/rear-wiper-134.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/Grand-i10-Nios/10096/1684298344769/headlight-43.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Grand-i10-Nios/10096/1684298105714/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Grand-i10-Nios/10096/1684298105714/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Grand-i10-Nios/10096/1684298105714/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Grand-i10-Nios/10096/1684298105714/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Grand-i10-Nios/10096/1684298105714/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Grand-i10-Nios/10096/1684298105714/ignition-start-stop-button-142.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Grand-i10-Nios/10096/1684298105714/center-tunnel-with-attached-smartphone-123.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Grand-i10-Nios/10096/1684298105714/airbags-94.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Grand-i10-Nios/10096/1684298105714/interior-image-207.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/Grand-i10-Nios/10096/1684298105714/interior-image-208.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/Grand-i10-Nios/11882/Hyundai-Grand-i10-Nios-Magna-Duo-CNG/1722917327687/221_fiery-red_8d0000.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/Grand-i10-Nios/10096/1684304585535/226_typhoon-silver_c2c7ce.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/Grand-i10-Nios/10096/1684304585535/228_Altas-white_969393.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/Grand-i10-Nios/10089/1775817985579/Titan-grey-matte_26252c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/Grand-i10/7716/1718161798565/222_Altas-white-With-Abyss-Black_918e8e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/Grand-i10-Nios/10096/1684304585535/224_titan-gray_1d1b23.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/Grand-i10-Nios/10096/1714976468469/230_Amazon-Grey_30312d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/Grand-i10-Nios/9467/1674211720865/227_aqua-teal_002534.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/Grand-i10-Nios/10096/1684304585535/229_Spark-Green.jpg"
+    ]
+  }
+}

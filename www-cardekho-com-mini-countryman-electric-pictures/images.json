@@ -1,0 +1,33 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/mini/countryman-electric/pictures",
+  "generatedAt": "2026-04-15T12:13:29.901Z",
+  "summary": {
+    "exterior": 8,
+    "interior": 5,
+    "colors": 1,
+    "total": 14
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Countryman-Electric/5191/1769679539585/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Countryman-Electric/5191/1721906555943/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Countryman-Electric/5191/1721906555943/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Countryman-Electric/5191/1721906555943/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Countryman-Electric/5191/1721906555943/side-view-(right)-38.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Countryman-Electric/5191/1721906555943/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Countryman-Electric/5191/1721906555943/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Countryman-Electric/5191/1721906555943/sun-roof-moon-roof-81.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Countryman-Electric/5191/1721906299902/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Countryman-Electric/5191/1721906299902/steering-controls-138.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Countryman-Electric/5191/1750164949302/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Countryman-Electric/5191/1721906299902/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Countryman-Electric/5191/1750164949302/interior-image-207.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Mini/Countryman-Electric/5191/1721906620662/221_Gray_5f6660.jpg"
+    ]
+  }
+}

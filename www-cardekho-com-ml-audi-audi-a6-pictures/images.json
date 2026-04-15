@@ -1,0 +1,38 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ml/Audi/Audi_A6/pictures",
+  "generatedAt": "2026-04-15T12:13:30.815Z",
+  "summary": {
+    "exterior": 10,
+    "interior": 4,
+    "colors": 5,
+    "total": 19
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A6/10551/1757140056684/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A6/10552/1700631019657/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A6/10552/1700631019657/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A6/10552/1700631019657/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A6/10552/1700631019657/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A6/10552/1700631019657/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A6/10552/1700631019657/side-view-(right)-38.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A6/10552/1700631019657/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A6/10552/1700631019657/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A6/10552/1700631019657/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A6/10552/1700630964086/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A6/10552/1700630964086/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A6/10552/1700630964086/center-console-55.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A6/10552/1700630964086/interior-image-207.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Audi/A6/10552/1700631416593/224_Firmament-Blue-Metallic_11192c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Audi/A6/10552/1700631416593/222_Manhattan-Gray-Metallic_282c2f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Audi/A6/10553/1727323172387/223_Madeira-Brown-Metallic_292524.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Audi/A6/10552/1700631416593/225_Mythos-Black-Metallic_0c0c0c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Audi/A6/10552/1700631416593/223_Glacier-White-Metallic_c2c7ca.jpg"
+    ]
+  }
+}

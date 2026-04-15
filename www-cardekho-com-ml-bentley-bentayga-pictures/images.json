@@ -1,0 +1,44 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ml/bentley/bentayga/pictures",
+  "generatedAt": "2026-04-15T12:13:58.355Z",
+  "summary": {
+    "exterior": 4,
+    "interior": 6,
+    "colors": 15,
+    "total": 25
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Bentley/Bentayga/7891/1770880450103/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Bentley/Bentayga/7891/1676963260963/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Bentley/Bentayga/7891/1750054591169/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Bentley/Bentayga/7891/1750054591169/exterior-image-166.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Bentley/Bentayga/7891/1676963220178/steering-controls-138.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Bentley/Bentayga/7891/1676963220178/configuration-selector-knob-140.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Bentley/Bentayga/7891/1676963220178/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Bentley/Bentayga/7891/1750054670337/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Bentley/Bentayga/7891/1676963220178/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Bentley/Bentayga/7891/1750054670337/interior-image-207.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Bentayga/7891/1676963618698/232_Bronze_3a2823.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Bentayga/7891/1676963618698/225_Glacier-White-_afaea6.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Bentayga/7891/1676963618698/235_Black-Crystal_202020.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Bentayga/7891/1676963618698/224_Special-Magnolia_77674c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Bentayga/7891/1676963618698/227_Magenta_32141e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Bentayga/7891/1676963618698/230_Rose-Gold_9a7462.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Bentayga/7891/1676963618698/233_Camel_997b5a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Bentayga-EWB/9587/Bentley-Bentayga-EWB-Azure/1721298859147/235_Black-Crystal_202020.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Bentayga/7891/1676963618698/229_Apple-Green_529041.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Bentayga/7891/1676963618698/223_Magnetic-over-Rose-Gold_75594c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Bentayga/7891/1676963618698/228_St-James-Red_751013.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Bentayga/7891/1676963618698/221_Ice_a0a9ab.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Bentayga/7891/1676963618698/234_Blue-Crystal_273e51.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Bentayga/7891/1676963618698/231_Orange-Flame_643629.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Bentley/Bentayga/7891/1676963618698/226_Silver-Storm_a7a295.jpg"
+    ]
+  }
+}

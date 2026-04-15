@@ -1,0 +1,60 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/te/ferrari/812/pictures",
+  "generatedAt": "2026-04-15T12:20:19.538Z",
+  "summary": {
+    "exterior": 9,
+    "interior": 6,
+    "colors": 26,
+    "total": 41
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/812/7859/1769145956628/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/812/7859/1591680599100/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/812/7859/1591680599100/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/812/7859/1591680599100/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/812/7859/1591680599100/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/812/7859/1591680599100/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/812/7859/1591680599100/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/812/7859/1591680599100/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/812/7859/1591680599100/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/812/7859/1591680539424/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/812/7859/1591680539424/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/812/7859/1591680539424/pedals-82.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/812/7859/1591680539424/interior-image-208.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/812/7859/1591680539424/interior-image-209.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/812/7859/1591680539424/interior-image-210.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/241_avorio_dcd6c7.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/224_rosso-ferarri-f1_8c4243.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/231_blu-pozzi_6e7178.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/240_grigio-ferro_2c2a29.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/229_bianco-avus_dfe1db.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/235_grigio-titanio-mettal_9da2a5.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/236_grigio-silverstone_7b7b7b.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/245_verde-british_767b76.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/233_grigio-alloy_b6c2c2.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/222_bianco-cervino_c2c2c2.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/223_grigio-gts_2c2e2c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/244_blu-swaters_70737a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/238_blue-abu-dhabi_8a94a0.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/246_blu-scozia_090b14.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/232_grigio-ingrid_afa38c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/234_argento-nurburgring_aeaeac.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/242_ganna-de-fugile_646464.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/221_rosso-70-anni_833d3a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/230_nero_8a8a8a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/237_nero-daytone_696969.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/225_giallo-modena_e2d18c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/227_rosso-corsa_e59b95.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/228_rosso-mugello_bb9e9d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/239_blue-tour-de-france_848994.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/226_rosso-scuderia_eb8777.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/812/7859/1675243567822/243_grigio-scuro_797977.jpg"
+    ]
+  }
+}

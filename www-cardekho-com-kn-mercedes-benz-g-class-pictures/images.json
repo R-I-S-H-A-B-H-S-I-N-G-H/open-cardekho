@@ -1,0 +1,47 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/kn/mercedes-benz/g-class/pictures",
+  "generatedAt": "2026-04-15T12:11:41.510Z",
+  "summary": {
+    "exterior": 10,
+    "interior": 11,
+    "colors": 7,
+    "total": 28
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/G-Class/10258/1763533134182/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/G-Class/10258/1698823785104/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/G-Class/10258/1698823785104/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/G-Class/10258/1698823785104/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/G-Class/10258/1698823785104/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/G-Class/10258/1698823785104/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/G-Class/12645/1749734587869/exterior-image-167.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/G-Class/12645/1749734587869/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/G-Class/12645/1749734587869/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/G-Class/10258/1698823785104/hill-assist-161.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/G-Class/10258/1698823732974/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/G-Class/10258/1698823732974/passenger-view-56.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/G-Class/10258/1698823732974/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/G-Class/12645/Mercedes-Benz-G-Class-AMG-G-63-Collectors-Edition/1749734633301/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/G-Class/10258/1698823732974/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/G-Class/12645/Mercedes-Benz-G-Class-AMG-G-63-Collectors-Edition/1749734633301/center-console-55.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/G-Class/12645/Mercedes-Benz-G-Class-AMG-G-63-Collectors-Edition/1749734633301/glovebox-(closed)-129.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/G-Class/10258/1698823732974/parking-camera-display-136.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/G-Class/10258/1698823732974/speakers-58.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/G-Class/10258/1698823732974/ac-controls-151.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/G-Class/10258/1698823732974/ambient-lighting-view-181.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/G-Class/10259/1690024029305/227_Obsidian-black-metallic_0b0d11.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/G-Class/10259/1690024029305/229_Selenite-grey-metallic_44454e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/G-Class/10259/1690024029305/226_Rubellite-red-metallic_120a0e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/G-Class/10259/1690024029305/222_Polar-white_a3a5a9.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/G-Class/10259/1690024029305/224_Brilliant-blue-metallic_191f3d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/G-Class/10259/1690024029305/225_Mojave-silver-metallic_494a4e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/G-Class/10259/1690024029305/228_Iridium-silver-metallic_6e6e78.jpg"
+    ]
+  }
+}

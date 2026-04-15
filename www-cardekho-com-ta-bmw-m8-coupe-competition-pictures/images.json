@@ -1,0 +1,44 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ta/bmw/m8-coupe-competition/pictures",
+  "generatedAt": "2026-04-15T12:17:14.569Z",
+  "summary": {
+    "exterior": 9,
+    "interior": 7,
+    "colors": 9,
+    "total": 25
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M8-Coupe-Competition/10583/1762779385889/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M8-Coupe-Competition/10583/1689672594709/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M8-Coupe-Competition/10583/1689672594709/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M8-Coupe-Competition/10583/1689672594709/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M8-Coupe-Competition/10583/1689672594709/exterior-image-167.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M8-Coupe-Competition/10583/1689672594709/exterior-image-168.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M8-Coupe-Competition/10583/1689672594709/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M8-Coupe-Competition/10583/1689672594709/exhaust-pipe-76.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M8-Coupe-Competition/10583/1689672594709/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/M8-Coupe-Competition/10583/1689672561465/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/M8-Coupe-Competition/10583/1689672561465/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/M8-Coupe-Competition/10583/1689672561465/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/M8-Coupe-Competition/10583/1689672561465/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/M8-Coupe-Competition/10583/1689672561465/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/M8-Coupe-Competition/10583/1689672561465/front-air-vents-144.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/M8-Coupe-Competition/10583/1689672561465/interior-image-207.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/M8-Coupe-Competition/10583/1689836731233/226_Brooklyn-Grey-metallic_c6cdcd.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/M8-Coupe-Competition/10583/1689836731233/228_Skyscraper-Grey-metallic_434748.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/M8-Coupe-Competition/10583/1689836731233/224_Tanzanite-Blue-metallic_030919.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/M8-Coupe-Competition/10583/1689836731233/225_Dravit-Grey-metallic_262c33.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/M8-Coupe-Competition/10583/1689836731233/222_Daytona-Beach-Blue-uni_6fbdd9.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/M8-Coupe-Competition/10583/1689836731233/223_Aventurine-Red-metallic_330102.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/M8-Coupe-Competition/10583/1689836731233/227_Marina-Bay-Blue-metallic_0f3070.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/M8-Coupe-Competition/10583/1689836731233/229_Black-Sapphire-metallic_222222.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/M8-Coupe-Competition/10583/1689836731233/221_Man-Green-metallic_0b4632.jpg"
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ta/lexus/rx/pictures",
+  "generatedAt": "2026-04-15T12:18:02.989Z",
+  "summary": {
+    "exterior": 13,
+    "interior": 16,
+    "colors": 11,
+    "total": 40
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lexus/RX/11360/1769081565510/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lexus/RX/11359/1701686322470/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lexus/RX/11359/1701686322470/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lexus/RX/11359/1701686322470/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lexus/RX/11359/1701686322470/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lexus/RX/11359/1750069519468/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lexus/RX/11359/1701686322470/top-view-117.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lexus/RX/11359/1750069519468/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lexus/RX/11359/1750069519468/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lexus/RX/11359/1750069519468/exterior-image-167.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lexus/RX/11359/1701686322470/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lexus/RX/11359/1701686322470/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lexus/RX/11359/1701686322470/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lexus/RX/11359/1701686203815/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lexus/RX/11359/1701686203815/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lexus/RX/11359/1701686203815/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lexus/RX/11359/1701686203815/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lexus/RX/11359/1701686203815/seats-(aerial-view)-53.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lexus/RX/11359/1701686203815/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lexus/RX/11359/1701686203815/upholstery-details-135.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lexus/RX/11359/1701686203815/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lexus/RX/11359/1701686203815/cup-holders-(front)-66.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lexus/RX/11359/1701686203815/seats-(turned-over)-113.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lexus/RX/11359/1701686203815/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lexus/RX/11359/1701686203815/front-air-vents-144.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lexus/RX/11359/1701686203815/rear-air-vents-86.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lexus/RX/11359/1701686203815/door-controls-40.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lexus/RX/11359/1701686203815/wireless-charging-pad-206.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lexus/RX/11359/1701686203815/ambient-lighting-view-181.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Lexus/RX/11359/1701688081866/226_red_e02a39.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lexus/RX/11359/1701688081866/228_silver_9898a0.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lexus/RX/11359/1701688081866/230_gray_5f5f5d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lexus/RX/11359/1701688081866/221_white_dfe1ee.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lexus/RX/11359/1701688081866/231_pearl-white_dfe1ee.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lexus/RX/11359/1701688081866/224_olive-green_353729.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lexus/RX/11359/1701688081866/223_lapis-blue_040388.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lexus/RX/11359/1701688081866/229_machine-gray_3c3e44.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lexus/RX/11359/1701688081866/227_black_111315.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lexus/RX/11359/1701688081866/225_orange_955341.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lexus/RX/11359/1701688081866/222_denim-blue_000d34.jpg"
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ml/maruti/jimny/pictures",
+  "generatedAt": "2026-04-15T12:15:18.861Z",
+  "summary": {
+    "exterior": 12,
+    "interior": 12,
+    "colors": 7,
+    "total": 31
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Jimny/6182/1762859095762/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Jimny/6182/1686117643111/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Jimny/6182/1686117643111/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Jimny/6182/1686117643111/side-view-(right)-38.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Jimny/6182/1686117643111/exterior-image-167.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Jimny/6182/1686117643111/exterior-image-168.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Jimny/6182/1686117643111/exterior-image-169.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Jimny/6182/1686117643111/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Jimny/6182/1686117643111/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Jimny/6182/1686117643111/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Jimny/6182/1686117643111/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Jimny/6182/1686117643111/rear-seats-(turned-over)-115.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Jimny/6182/1686117733660/side-mirror-(glass)-92.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Jimny/6182/1686117733660/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Jimny/6182/1686117733660/rear-view-mirror-courtesy-lamps-64.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Jimny/6182/1686117733660/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Jimny/6182/1686117733660/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Jimny/6182/1686117733660/seats-(aerial-view)-53.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Jimny/6182/1686117733660/glovebox-(closed)-129.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Jimny/6182/1686117733660/seats-(turned-over)-113.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Jimny/6182/1686117733660/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Jimny/6182/1686117733660/interior-image-207.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Jimny/6182/1686117733660/interior-image-208.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Jimny/6182/1686117733660/interior-image-209.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Jimny/6182/1673849807314/227_Pearl-Artic-White_fffffd.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Jimny/6182/1717991758463/222_Sizzling-Red-With-Bluish-Black-Roof_b7392c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Jimny/6182/1673849807314/226_Granite-Grey_4d4d4d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Jimny/6182/1673849807314/224_Bluish-Black_242933.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Jimny/6182/1673849807314/225_Sizzling-Red_b7392c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Jimny/6182/1673849807314/223_NEXA-Blue_334979.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Jimny/6182/1717991758463/221_Kinetic-Yellow-With-Bluish-Black-Roof_a9b04c.jpg"
+    ]
+  }
+}

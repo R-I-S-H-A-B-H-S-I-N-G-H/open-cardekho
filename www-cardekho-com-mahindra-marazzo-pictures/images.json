@@ -1,0 +1,53 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/mahindra/marazzo/pictures",
+  "generatedAt": "2026-04-15T12:12:47.658Z",
+  "summary": {
+    "exterior": 17,
+    "interior": 13,
+    "colors": 4,
+    "total": 34
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Marazzo/10757/1758198958040/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Marazzo/10758/1690195787290/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Marazzo/10758/1690195787290/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Marazzo/10758/1690195787290/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Marazzo/10758/1690195787290/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Marazzo/10758/1690195787290/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Marazzo/10758/1690195787290/front-right-view-120.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Marazzo/10758/1690195787290/side-view-(right)-38.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Marazzo/10758/1690195787290/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Marazzo/10758/1690195787290/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Marazzo/10758/1690195787290/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Marazzo/10758/1690195787290/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Marazzo/10758/1690195787290/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Marazzo/10758/1690195787290/antenna-80.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Marazzo/10758/1690195787290/exhaust-pipe-76.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Marazzo/10758/1690195787290/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Marazzo/10758/1690195787290/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mahindra/Marazzo/10758/1690195716318/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mahindra/Marazzo/10758/1690195716318/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mahindra/Marazzo/10758/1690195716318/steering-controls-138.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mahindra/Marazzo/10758/1690195716318/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mahindra/Marazzo/10758/1690195716318/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mahindra/Marazzo/10758/1690195716318/upholstery-details-135.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mahindra/Marazzo/10758/1690195716318/center-console-55.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mahindra/Marazzo/10758/1690195716318/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mahindra/Marazzo/10758/1690195716318/ac-controls-151.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mahindra/Marazzo/10758/1690195716318/reading-lamps-84.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mahindra/Marazzo/10758/1690195716318/rear-side-curtains-147.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mahindra/Marazzo/10758/1690195716318/interior-image-207.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mahindra/Marazzo/10758/1690195716318/interior-image-208.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Mahindra/Marazzo/7948/1632224683431/223_Shimmering-Silver_969696.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mahindra/Marazzo/7948/1632224683431/224_Iceberg-white_f1edde.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mahindra/Marazzo/7948/1632224683431/221_Aqua-Marine_324047.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mahindra/Marazzo/10757/1760014736741/222_Oceanic-Black_272725.jpg"
+    ]
+  }
+}

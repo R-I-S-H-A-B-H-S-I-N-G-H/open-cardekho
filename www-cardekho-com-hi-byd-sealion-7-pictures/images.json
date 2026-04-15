@@ -1,0 +1,36 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/hi/byd/sealion-7/pictures",
+  "generatedAt": "2026-04-15T12:07:23.768Z",
+  "summary": {
+    "exterior": 7,
+    "interior": 6,
+    "colors": 4,
+    "total": 17
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BYD/Sealion-7/12273/1768892259667/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BYD/Sealion-7/12273/1739793527016/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BYD/Sealion-7/12273/1739793527016/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BYD/Sealion-7/12273/1739793527016/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BYD/Sealion-7/12273/1750073202883/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BYD/Sealion-7/12273/1750073202883/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BYD/Sealion-7/12273/1750073202883/exterior-image-167.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BYD/Sealion-7/12273/1739793480946/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BYD/Sealion-7/12273/1739793480946/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BYD/Sealion-7/12273/1739793480946/front-armrest-185.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BYD/Sealion-7/12273/1739793480946/center-console-55.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BYD/Sealion-7/12273/1739793480946/glovebox-(closed)-129.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BYD/Sealion-7/12273/1739793480946/ambient-lighting-view-181.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/BYD/Sealion-7/12273/1739793581236/223_White_829aa8.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BYD/Sealion-7/12273/1739793581236/221_Blue_1d416c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BYD/Sealion-7/12273/1739793581236/224_Black_080d15.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BYD/Sealion-7/12273/1737205276094/222_Atlantis-Gray_344557.jpg"
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/tata/yodha-pickup/pictures",
+  "generatedAt": "2026-04-15T12:19:35.422Z",
+  "summary": {
+    "exterior": 6,
+    "interior": 6,
+    "colors": 1,
+    "total": 13
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Yodha-Pickup/7621/1769504815932/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Yodha-Pickup/7624/1609147376028/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Yodha-Pickup/7624/1609147376028/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Yodha-Pickup/7624/1609147376028/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Yodha-Pickup/7624/1609147376028/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Yodha-Pickup/7624/1609147376028/exterior-image-164.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Yodha-Pickup/7624/1609150413830/engine-50.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Yodha-Pickup/7624/1609150413830/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Yodha-Pickup/7624/1609150413830/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Yodha-Pickup/7624/1609150413830/glovebox-(closed)-129.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Yodha-Pickup/7624/1609150413830/interior-image-210.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Yodha-Pickup/7624/1609150413830/interior-image-211.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Tata/Yodha-Pickup/7620/1594206193136/white.jpg"
+    ]
+  }
+}

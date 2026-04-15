@@ -1,0 +1,43 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/te/bmw/m5/pictures",
+  "generatedAt": "2026-04-15T12:20:09.786Z",
+  "summary": {
+    "exterior": 15,
+    "interior": 8,
+    "colors": 1,
+    "total": 24
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M5/11821/1762779160108/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M5-2025/11821/1719462197562/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M5-2025/11821/1719462197562/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M5-2025/11821/1719462197562/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M5-2025/11821/1719462197562/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M5-2025/11821/1719462197562/side-view-(right)-38.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M5-2025/11821/1719462197562/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M5-2025/11821/1719462197562/top-view-117.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M5-2025/11821/1719462197562/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M5-2025/11821/1719462197562/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M5-2025/11821/1719462197562/gas-cap-(open)-77.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M5-2025/11821/1719462197562/exhaust-pipe-76.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M5-2025/11821/1719462197562/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M5-2025/11821/1719462197562/taillight-44.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M5-2025/11821/1719462197562/front-grill---logo-98.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/M5-2025/11821/1719462136792/engine-50.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/M5-2025/11821/1719462136792/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/M5-2025/11821/1719462136792/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/M5-2025/11821/1719462136792/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/M5-2025/11821/1719462136792/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/M5-2025/11821/1719462136792/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/M5-2025/11821/1719462136792/open-trunk-49.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/M5-2025/11821/1719462136792/interior-image-207.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/M5-2025/11821/1719462275388/221_Green_004734.jpg"
+    ]
+  }
+}

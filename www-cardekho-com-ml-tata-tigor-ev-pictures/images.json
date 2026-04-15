@@ -1,0 +1,52 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ml/tata/tigor-ev/pictures",
+  "generatedAt": "2026-04-15T12:16:12.021Z",
+  "summary": {
+    "exterior": 14,
+    "interior": 16,
+    "colors": 3,
+    "total": 33
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor-EV/9458/1755866201716/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor-EV/9458/1669190352885/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor-EV/9458/1749186638675/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor-EV/9458/1669190352885/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor-EV/9458/1669190352885/front-wiper-96.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor-EV/9458/1669190352885/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor-EV/9458/1669190352885/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor-EV/9458/1669190352885/side-mirror-(glass)-92.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor-EV/9458/1669190352885/door-handle-45.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor-EV/9458/1669190352885/antenna-80.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor-EV/9458/1669190352885/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor-EV/9458/1669190352885/front-fog-lamp-41.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor-EV/9458/1669190352885/taillight-44.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor-EV/9458/1669190352885/front-grill---logo-98.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor-EV/9458/1669190203891/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor-EV/9458/1669190203891/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor-EV/9458/1669190203891/steering-controls-138.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor-EV/9458/1669190203891/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor-EV/9458/1669190203891/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor-EV/9458/1669190203891/seats-(aerial-view)-53.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor-EV/9458/1669190203891/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor-EV/9458/1669190203891/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor-EV/9458/1669190203891/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor-EV/9458/1669190203891/rear-arm-rest-close-view-194.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor-EV/9458/1669190203891/glovebox-(closed)-129.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor-EV/9458/1669190203891/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor-EV/9458/1669190203891/speakers-58.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor-EV/9458/1669190203891/ac-controls-151.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor-EV/9458/1669190203891/front-air-vents-144.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor-EV/9458/1749186711193/interior-image-207.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Tata/Tigor-EV/9458/1760336761339/Signature-Teal-Blue-with-Dual-tone_30495d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Tata/Tigor-EV/9458/1760336761339/Magnetic-Red_89171a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Tata/Tigor-EV/9458/1760336761339/Daytona-Grey-with-Dual-tone_686868.jpg"
+    ]
+  }
+}

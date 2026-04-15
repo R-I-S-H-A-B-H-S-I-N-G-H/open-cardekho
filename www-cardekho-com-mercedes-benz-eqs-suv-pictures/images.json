@@ -1,0 +1,47 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/mercedes-benz/eqs-suv/pictures",
+  "generatedAt": "2026-04-15T12:13:17.023Z",
+  "summary": {
+    "exterior": 11,
+    "interior": 7,
+    "colors": 10,
+    "total": 28
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQS-SUV/8970/1763532863673/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQS-SUV/8970/1726547178125/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQS-SUV/8970/1726547178125/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQS-SUV/8970/1726547178125/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQS-SUV/8970/1726547178125/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQS-SUV/8970/1726547178125/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQS-SUV/8970/1726547178125/side-view-(right)-38.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQS-SUV/8970/1726547178125/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQS-SUV/8970/1726547178125/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQS-SUV/8970/1726547178125/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQS-SUV/8970/1726547178125/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQS-SUV/8970/1726547223630/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQS-SUV/8970/1726547223630/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQS-SUV/8970/1726547223630/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQS-SUV/8970/1726547223630/front-armrest-185.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQS-SUV/8970/1726547223630/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQS-SUV/8970/1726547223630/center-console-55.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQS-SUV/8970/1726547223630/interior-image-207.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/EQS-SUV/8970/1726547272893/223_VELVET-BROWN-METALLIC-PAINT_7e6b5d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/EQS-SUV/8970/1726547272893/229_BLACK-LACQUER_181818.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/EQS-SUV/8970/1726547272893/225_OBSIDIAN-BLACK---METALLIC-PAINT_1d1d1d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/EQS-SUV/8970/1726547272893/221_SMARAGDGREEN---METALLIC-PAINT_1d3634.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/EQS-SUV/8970/1726547272893/222_SELENITGREY---METALLIC-PAINT_697171.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/EQS-SUV/8970/1726547272893/227_OPALITH-WHITE---METALLIC-PAINT_cdd0ce.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/EQS-SUV/8970/1726547272893/226_HIGH-TECH-SILBER---METALLICLACK_a5b3bd.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/EQS-SUV/8970/1726547272893/230_SODALITHBLUE---METALLIC-PAINT_2f4669.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/EQS-SUV/8970/1726547272893/224_POLAR-WHITE---NON-METALLIC-PAINT_d5d8da.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/EQS-SUV/8970/1726547272893/228_ALPINGRAU-UNILACK_8d8b90.jpg"
+    ]
+  }
+}

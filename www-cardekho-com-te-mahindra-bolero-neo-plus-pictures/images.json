@@ -1,0 +1,34 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/te/mahindra/bolero-neo-plus/pictures",
+  "generatedAt": "2026-04-15T12:21:04.620Z",
+  "summary": {
+    "exterior": 7,
+    "interior": 5,
+    "colors": 3,
+    "total": 15
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Bolero-Neo-Plus/9137/1758198862271/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Bolero-Neo-Plus/9137/1713257900879/side-view-(right)-38.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Bolero-Neo-Plus/9137/1749624850374/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Bolero-Neo-Plus/9137/1749624850374/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Bolero-Neo-Plus/9137/1713257900879/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Bolero-Neo-Plus/9137/1713257900879/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Bolero-Neo-Plus/9137/1713257900879/front-fog-lamp-41.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mahindra/Bolero-Neo-Plus/9137/1713257865059/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mahindra/Bolero-Neo-Plus/9137/1713257865059/seats-(aerial-view)-53.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mahindra/Bolero-Neo-Plus/9137/1713257865059/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mahindra/Bolero-Neo-Plus/9137/1713257865059/seats-(turned-over)-113.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mahindra/Bolero-Neo-Plus/9137/1713257865059/airbags-94.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Mahindra/Bolero-Neo-Plus/9137/1713258214729/222_DIAMOND-WHITE_249.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mahindra/Bolero-Neo-Plus/9137/1713258214729/223_NAPOLI-BLACK_202020.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mahindra/Bolero-Neo-Plus/9137/1739186269558/Bolero-Neo-Plux-Dsat-Silver_8d8f93.jpg"
+    ]
+  }
+}

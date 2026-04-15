@@ -1,0 +1,46 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ta/Maruti/Maruti_Grand_Vitara/pictures",
+  "generatedAt": "2026-04-15T12:16:46.928Z",
+  "summary": {
+    "exterior": 9,
+    "interior": 8,
+    "colors": 10,
+    "total": 27
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Grand-Vitara/10501/1755776910397/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Grand-Vitara/10502/1774615693585/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Grand-Vitara/12477/1774508038204/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Grand-Vitara/10505/1689588262879/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Grand-Vitara/10505/1689588262879/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Grand-Vitara/10505/1689588262879/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Grand-Vitara/10505/1689588262879/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Grand-Vitara/10505/1689588262879/sun-roof-moon-roof-81.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Grand-Vitara/10502/1774615693585/airbags-94.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Grand-Vitara/10505/1689588404043/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Grand-Vitara/10505/1689588404043/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Grand-Vitara/10505/1689588404043/seats-(aerial-view)-53.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Grand-Vitara/10505/1689588404043/front-armrest-185.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Grand-Vitara/10505/1689588404043/glovebox-(closed)-129.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Grand-Vitara/10505/1689588404043/rear-air-vents-86.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Grand-Vitara/10505/1689588404043/wireless-charging-pad-206.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Grand-Vitara/10505/1689588404043/interior-image-207.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Grand-Vitara/10505/1689922798930/226_arctic-white_9ca7b8.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Grand-Vitara/10505/1689922798930/228_opulent-red_e6948a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Grand-Vitara/10507/1718165663812/223_opulent-red-midnight-black_d37368.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Grand-Vitara/10505/1689922798930/229_chestnut-brown_433a32.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Grand-Vitara/10507/1718165663812/222_splendid-silver-metalic_626b7c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Grand-Vitara/10505/1689922798930/230_grandeur-gray_2b313d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Grand-Vitara/10507/1718166191583/224_arctic-white-midnight-black_a3a5a7.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Grand-Vitara/10505/1689922798930/225_midnight-black_a3a5a7.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Grand-Vitara/10505/1689922798930/221_nexa-blue_213069.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Grand-Vitara/10505/1689922798930/227_splendid-silver-_747f92.jpg"
+    ]
+  }
+}

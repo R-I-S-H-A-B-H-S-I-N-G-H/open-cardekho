@@ -1,0 +1,50 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/te/rolls-royce/cullinan/pictures",
+  "generatedAt": "2026-04-15T12:22:09.873Z",
+  "summary": {
+    "exterior": 7,
+    "interior": 10,
+    "colors": 14,
+    "total": 31
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Rolls-Royce/Cullinan/12111/1769072813162/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Rolls-Royce/Cullinan/12111/1727511962735/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Rolls-Royce/Cullinan/12111/1727511962735/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Rolls-Royce/Cullinan/12111/1727511962735/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Rolls-Royce/Cullinan/12111/1727511962735/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Rolls-Royce/Cullinan/12111/1727511962735/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Rolls-Royce/Cullinan/12111/1727511962735/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Rolls-Royce/Cullinan/12111/1727512015044/perspective-view(-doors-open)-145.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Rolls-Royce/Cullinan/12111/1727512015044/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Rolls-Royce/Cullinan/12111/1727512015044/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Rolls-Royce/Cullinan/12111/1727512015044/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Rolls-Royce/Cullinan/12111/1727512015044/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Rolls-Royce/Cullinan/12111/1727512015044/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Rolls-Royce/Cullinan/12111/1727512015044/rear-arm-rest-close-view-194.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Rolls-Royce/Cullinan/12111/1727512015044/center-console-55.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Rolls-Royce/Cullinan/12111/1727512015044/open-trunk-49.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Rolls-Royce/Cullinan/12111/1727512015044/entertainment-system-(rear)-143.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Cullinan/12111/1727512214283/229_Lyrical-Copper_150f0c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Cullinan/12111/1740381195892/Belladonna-Purple_0c040b.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Cullinan/12111/1740381195892/Dark-Emerald_09110c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Cullinan/12111/1727512214283/222_English-White_bcbfbc.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Cullinan/12111/1740389230282/Scala-Red_39030a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Cullinan/12111/1740381195892/Midnight-Sapphire_020912.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Cullinan/12111/1740381195892/Anthracite_2a2c2d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Cullinan/12111/1740381195892/Jubilee-Silver_6d6f6f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Cullinan/12111/1740381195892/Silver_a6aaa9.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Cullinan/12111/1740381195892/Black-Diamond_0e1011.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Cullinan/12111/1740381195892/Darkest-Tungsten_22282c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Cullinan/12111/1740381195892/Iguazu-Blue_243349.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Cullinan/12111/1740381195892/Tempest-Grey_747271.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Rolls-Royce/Cullinan/12111/1740381195892/Bohemian-Red_100503.jpg"
+    ]
+  }
+}

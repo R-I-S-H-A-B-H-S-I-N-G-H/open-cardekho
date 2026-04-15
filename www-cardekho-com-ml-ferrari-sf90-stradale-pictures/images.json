@@ -1,0 +1,64 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ml/ferrari/sf90-stradale/pictures",
+  "generatedAt": "2026-04-15T12:14:21.026Z",
+  "summary": {
+    "exterior": 10,
+    "interior": 10,
+    "colors": 25,
+    "total": 45
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/SF90-Stradale/7858/1769146314549/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/SF90-Stradale/7858/1591681679806/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/SF90-Stradale/7858/1591681679806/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/SF90-Stradale/7858/1591681679806/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/SF90-Stradale/7858/1591681679806/top-view-117.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/SF90-Stradale/7858/1591681679806/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/SF90-Stradale/7858/1591681679806/gas-cap-(open)-77.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/SF90-Stradale/7858/1591681679806/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/SF90-Stradale/7858/1591681679806/taillight-44.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/SF90-Stradale/7858/1591681679806/hands-free-boot-release-157.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/SF90-Stradale/7858/1591681589613/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/SF90-Stradale/7858/1591681589613/passenger-view-56.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/SF90-Stradale/7858/1591681589613/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/SF90-Stradale/7858/1591681589613/steering-controls-138.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/SF90-Stradale/7858/1591681589613/configuration-selector-knob-140.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/SF90-Stradale/7858/1591681589613/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/SF90-Stradale/7858/1591681589613/speakers-58.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/SF90-Stradale/7858/1591681589613/ac-controls-151.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/SF90-Stradale/7858/1591681589613/interior-image-207.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/SF90-Stradale/7858/1591681589613/interior-image-208.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1593848000289/227_AVORIO_d2cbb9.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1675255513692/221_Rosso-Ferrari-F1-75_310909.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1593848000289/239_BLU-POZZI_1e2128.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1593848000289/228_GRIGIO-FERRO_adacaa.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1593848000289/241_BIANCO-AVUS_e1dfdb.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1593848000289/235_GRIGIO-TITANIO-METALL_313639.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1593848000289/234_GRIGIO-SILVERSTONE_787878.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1593848000289/225_VERDE-BRITISH_9ca39e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1593848000289/237_GRIGIO-ALLOY_5c6b6e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1593848000289/222_BLU-SWATERS_787e8c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1593848000289/233_BLU-ABU-DHABI_7d8ea0.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1593848000289/224_BLU-SCOZIA_9b9ba3.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1593848000289/238_GRIGIO-INGRID_c9c2b2.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1593848000289/236_ARGENTO-NURBURG%C2%ADRING_7b7c77.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1593848000289/230_ROSSO-DINO_e78b76.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1593848000289/226_CANNA-DI-FUCILE_9d9d9f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1593848000289/240_NERO_060606.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1675255513692/224_Nero-Daytona_050505.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1593848000289/229_ROSSO-FIORANO_7e5b59.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1593848000289/245_GIALLO-MODENA_8b6b14.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1675255513692/222_Rosso-Corsa_77010d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1675255513692/223_Rosso-Mugello_2a0807.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1593848000289/231_BLU-TOUR-DE-FRANCE_192232.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1593848000289/244_ROSSO-SCUDERIA_e6998d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/SF90-Stradale/7858/1593848000289/221_GRIGIO-SCURO_858482.jpg"
+    ]
+  }
+}

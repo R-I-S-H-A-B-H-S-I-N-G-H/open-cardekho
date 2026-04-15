@@ -1,0 +1,40 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/kn/Audi/Audi_A3/pictures",
+  "generatedAt": "2026-04-15T12:01:17.638Z",
+  "summary": {
+    "exterior": 11,
+    "interior": 9,
+    "colors": 1,
+    "total": 21
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A3-2024/7785/1728643547384/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A3-2021/7785/1587461646847/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A3-2021/7785/1587461646847/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A3-2021/7785/1587461646847/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A3-2021/7785/1587461646847/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A3-2021/7785/1587461646847/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A3-2021/7785/1587461646847/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A3-2021/7785/1587461646847/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A3-2021/7785/1587461646847/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A3-2021/7785/1587461646847/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Audi/A3-2021/7785/1587461646847/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A3-2021/7785/1587461718757/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A3-2021/7785/1587461718757/infotainment-stytem-57.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A3-2021/7785/1587461718757/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A3-2021/7785/1587461718757/steering-controls-138.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A3-2021/7785/1587461718757/configuration-selector-knob-140.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A3-2021/7785/1587461718757/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A3-2021/7785/1587461718757/glovebox-(closed)-129.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A3-2021/7785/1587461718757/interior-image-207.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Audi/A3-2021/7785/1587461718757/interior-image-208.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Audi/A3-2021/7785/1587462715555/221_gray_656c74.jpg"
+    ]
+  }
+}

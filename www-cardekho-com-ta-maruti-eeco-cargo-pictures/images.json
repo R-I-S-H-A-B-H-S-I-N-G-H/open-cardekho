@@ -1,0 +1,32 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ta/maruti/eeco-cargo/pictures",
+  "generatedAt": "2026-04-15T12:18:19.050Z",
+  "summary": {
+    "exterior": 6,
+    "interior": 5,
+    "colors": 2,
+    "total": 13
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Eeco-Cargo/9449/1762858188201/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Eeco-Cargo/9449/1669362351105/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Eeco-Cargo/9449/1669362351105/front-wiper-96.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Eeco-Cargo/9449/1669362351105/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Eeco-Cargo/9449/1669362351105/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Eeco-Cargo/9449/1669362351105/headlight-43.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Eeco-Cargo/9449/1669362437575/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Eeco-Cargo/9449/1669362437575/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Eeco-Cargo/9449/1669362437575/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Eeco-Cargo/9449/1669362437575/glovebox-(closed)-129.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Eeco-Cargo/9449/1669362437575/ac-controls-151.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Eeco-Cargo/8873/1646289021346/222_silky-silver_f2f2f2.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Eeco-Cargo/8873/1646289021346/221_white_ffffff.jpg"
+    ]
+  }
+}

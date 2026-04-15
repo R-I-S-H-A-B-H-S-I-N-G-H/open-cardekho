@@ -1,0 +1,39 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/kn/toyota/fortuner-legender/pictures",
+  "generatedAt": "2026-04-15T12:12:20.630Z",
+  "summary": {
+    "exterior": 12,
+    "interior": 7,
+    "colors": 1,
+    "total": 20
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Fortuner-Legender/10229/1764935522846/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Fortuner-Legender/10229/1749010740042/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Fortuner-Legender/10229/1749010740042/window-line-158.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Fortuner-Legender/10229/1749726924621/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Fortuner-Legender/10229/1749726924621/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Fortuner-Legender/10229/1749726924621/exterior-image-167.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Fortuner-Legender/10229/1749726924621/exterior-image-168.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Fortuner-Legender/10229/1749010740042/exterior-image-170.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Fortuner-Legender/10229/1749010740042/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Fortuner-Legender/10229/1749010740042/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Fortuner-Legender/10229/1749010740042/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Fortuner-Legender/10229/1749010740042/hands-free-boot-release-157.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Fortuner-Legender/10229/1749010797408/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Fortuner-Legender/10229/1749010797408/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Fortuner-Legender/10229/1749010797408/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Fortuner-Legender/10229/1749010797408/upholstery-details-135.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Fortuner-Legender/10229/1749010797408/wireless-charging-pad-206.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Fortuner-Legender/10229/1749010797408/center-tunnel-with-attached-smartphone-123.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Fortuner-Legender/10229/1749010797408/airbags-94.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Toyota/Fortuner-Legender/10229/1686812131705/221_super-white_eeefef.jpg"
+    ]
+  }
+}

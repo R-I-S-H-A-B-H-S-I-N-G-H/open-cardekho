@@ -1,0 +1,47 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/te/mercedes-benz/eqs/pictures",
+  "generatedAt": "2026-04-15T12:21:46.147Z",
+  "summary": {
+    "exterior": 12,
+    "interior": 11,
+    "colors": 5,
+    "total": 28
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQS/8423/1763472088703/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQS/8423/1750080410879/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQS/8423/1750080410879/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQS/8423/1750080410879/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQS/8423/1750080410879/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQS/8423/1750080410879/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQS/8423/1750080410879/side-view-(right)-38.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQS/8423/1750080410879/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQS/8423/1750080410879/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQS/8423/1750080410879/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQS/8423/1750080410879/door-handle-45.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/EQS/8423/1750080410879/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQS/8423/1750080462498/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQS/8423/1750080462498/right-corner-front-view-137.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQS/8423/1750080462498/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQS/8423/1750080462498/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQS/8423/1750080462498/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQS/8423/1750080462498/upholstery-details-135.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQS/8423/1750080462498/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQS/8423/1750080462498/center-console-55.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQS/8423/1750080462498/glovebox-(closed)-129.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQS/8423/1750080462498/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/EQS/8423/1750080462498/interior-image-207.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/EQS/8423/1677306206604/228_High-tech-silver_a3a4ac.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/EQS/8423/1664539419237/224_Graphite-Grey_54565f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/EQS/8423/1664539419237/223_Nautic-Blue_253553.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/EQS/8423/1664539419237/221_Obsidian-Black_141319.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/EQS/8423/1664539419237/227_Diamond-White-Metallic_c6c3c1.jpg"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/kn/honda/amaze-2nd-gen/pictures",
+  "generatedAt": "2026-04-15T12:10:32.140Z",
+  "summary": {
+    "exterior": 3,
+    "interior": 2,
+    "colors": 5,
+    "total": 10
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Honda/Amaze-2nd-Gen/10519/1762413127692/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Honda/Amaze-2nd-Gen/10520/1775800833460/exterior-image-172.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Honda/Amaze-2nd-Gen/10519/1754477167669/grille-97.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Honda/Amaze-2nd-Gen/10519/1754477210599/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Honda/Amaze-2nd-Gen/10519/1754477210599/airbags-94.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Honda/Amaze/10519/1689918481598/224_platinum-white-pearl_bcbcc0.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Honda/Amaze/10519/1689918481598/223_lunar-silver-metallic_9ba3a9.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Honda/Amaze/10519/1689918481598/222_golden-brown-metallic_252222.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Honda/Amaze/10519/1689918481598/221_meteoroid-grey-metallic_22282d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Honda/Amaze/10519/1689918481598/225_radiant-red-metallic_861019.jpg"
+    ]
+  }
+}

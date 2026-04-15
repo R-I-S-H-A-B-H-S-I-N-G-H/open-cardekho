@@ -1,0 +1,70 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ml/ferrari/f8-tributo/pictures",
+  "generatedAt": "2026-04-15T12:14:19.692Z",
+  "summary": {
+    "exterior": 15,
+    "interior": 9,
+    "colors": 27,
+    "total": 51
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/F8-Tributo/7945/1769146100207/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/F8-Tributo/7945/1598599471404/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/F8-Tributo/7945/1598599471404/fornt-left-view-89.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/F8-Tributo/7945/1598599471404/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/F8-Tributo/7945/1598599471404/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/F8-Tributo/7945/1598599471404/top-view-117.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/F8-Tributo/7945/1598599471404/3d-model-163.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/F8-Tributo/7945/1598599471404/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/F8-Tributo/7945/1598599471404/front-wiper-96.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/F8-Tributo/7945/1598599471404/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/F8-Tributo/7945/1598599471404/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/F8-Tributo/7945/1598599471404/exhaust-pipe-76.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/F8-Tributo/7945/1598599471404/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/F8-Tributo/7945/1598599471404/front-fog-lamp-41.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/F8-Tributo/7945/1598599471404/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/F8-Tributo/7945/1598599621538/engine-50.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/F8-Tributo/7945/1598599621538/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/F8-Tributo/7945/1598599621538/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/F8-Tributo/7945/1598599621538/steering-controls-138.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/F8-Tributo/7945/1598599621538/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/F8-Tributo/7945/1598599621538/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/F8-Tributo/7945/1598599621538/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/F8-Tributo/7945/1598599621538/ac-controls-151.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/F8-Tributo/7945/1598599621538/ignition-start-stop-button-142.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/226_avorio_dcd6c7.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/245_rosso-ferarri-f1_8c4243.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/247_blu-corsa_899eb6.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/238_blu-pozzi_6e7178.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/227_grigio-ferro_757472.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/240_bianco-avus_dfe1db.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/234_grigio-titanio-mettal_9da2a5.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/233_grigio-silverstone_7b7b7b.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/223_verde-british_767b76.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/236_grigio-alloy_b6c2c2.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/246_bianco-cervino_eaeaea.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/221_blu-swaters_70737a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/231_blue-abu-dhabi_8a94a0.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/222_blu-scozia_090b14.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/237_grigio-ingrid_afa38c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/235_argento-nurburgring_aeaeac.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/229_rosso-dino_e68a74.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/225_ganna-de-fugile_646464.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/239_nero_858585.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/232_nero-daytone_696969.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/228_rosso-fiarno_a17371.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/244_giallo-modena_e2d18c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/242_rosso-corsa_e59b95.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/241_rosso-mugello_bb9e9d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/230_blue-tour-de-france_848994.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/243_rosso-scuderia_eb8777.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/F8-Tributo/7945/1675249330006/224_grigio-scored_797977.jpg"
+    ]
+  }
+}

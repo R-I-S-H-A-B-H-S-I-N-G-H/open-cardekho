@@ -1,0 +1,61 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ml/mercedes-benz/amg-gt-coupe/pictures",
+  "generatedAt": "2026-04-15T12:15:31.896Z",
+  "summary": {
+    "exterior": 18,
+    "interior": 25,
+    "colors": 0,
+    "total": 43
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1763470161601/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612348939/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612348939/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612348939/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612348939/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612348939/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612348939/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612348939/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612348939/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612348939/exterior-image-167.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612348939/exterior-image-168.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612348939/exterior-image-169.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612348939/exterior-image-170.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612348939/exterior-image-171.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612348939/exterior-image-172.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612348939/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612348939/exhaust-pipe-76.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612348939/headlight-43.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/engine-50.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/rear-view-mirror-courtesy-lamps-64.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/steering-controls-138.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/configuration-selector-knob-140.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/upholstery-details-135.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/seat-adjustments-control-65.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/open-trunk-49.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/seats-(turned-over)-113.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/speakers-58.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/ac-controls-151.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/door-controls-40.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/pedals-82.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/ambient-lighting-view-181.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/door-scuff-plate-202.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/interior-image-207.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/interior-image-208.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/AMG-GT-Coupe/11053/1692612264164/interior-image-209.jpg"
+    ],
+    "colors": []
+  }
+}

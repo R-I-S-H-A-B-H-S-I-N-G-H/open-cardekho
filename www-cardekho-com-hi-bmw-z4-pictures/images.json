@@ -1,0 +1,44 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/hi/bmw/z4/pictures",
+  "generatedAt": "2026-04-15T12:07:22.015Z",
+  "summary": {
+    "exterior": 14,
+    "interior": 6,
+    "colors": 5,
+    "total": 25
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/Z4/10183/1762780966159/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/Z4/10183/1685003672330/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/Z4/10183/1685003672330/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/Z4/10183/1685003672330/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/Z4/10183/1685003672330/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/Z4/10183/1685003672330/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/Z4/10183/1685003672330/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/Z4/10183/1685003672330/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/Z4/10183/1685003672330/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/Z4/10183/1685003672330/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/Z4/10183/1685003672330/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/Z4/10183/1685003672330/exhaust-pipe-76.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/Z4/10183/1685003672330/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/Z4/10183/1685003672330/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/Z4/10183/1685088248883/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/Z4/10183/1685088248883/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/Z4/10183/1685088248883/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/Z4/10183/1685088248883/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/Z4/10183/1685088248883/upholstery-details-135.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/Z4/10183/1685088248883/interior-image-207.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/Z4/10183/1685088377699/222_Skyscraper-grey-metallic_c7c8c8.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/Z4/10183/1685088377699/226_Alpine-White_dbdbdb.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/Z4/10183/1685088377699/224_M-Portimao-Blau-metallic_0b1e53.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/Z4/10183/1685088377699/223_San-francisco-red-metallic_480605.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/Z4/10183/1685088377699/221_Thundernight-metallic_654275.jpg"
+    ]
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ml/bmw/x3/pictures",
+  "generatedAt": "2026-04-15T12:14:09.073Z",
+  "summary": {
+    "exterior": 19,
+    "interior": 10,
+    "colors": 1,
+    "total": 30
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X3/11819/1770880789292/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X3/11819/1772530297488/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X3/11819/1772530297488/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X3/11819/1772530297488/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X3/11819/1772530297488/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X3/11819/1772530297488/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X3/11819/1772530297488/front-right-view-120.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X3/11819/1772530297488/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X3/11819/1772530297488/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X3/11819/1772530297488/exterior-image-168.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X3/11819/1772530297488/exterior-image-169.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X3/11819/1772530297488/exterior-image-170.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X3/11819/1772530297488/exterior-image-171.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X3/11819/1772530297488/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X3/11819/1772530297488/door-handle-45.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X3/11819/1772530297488/rear-wiper-134.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X3/11819/1772530297488/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X3/11819/1772530297488/taillight-44.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/X3/11819/1772530297488/front-grill---logo-98.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/X3/11819/1772530188196/passenger-view-56.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/X3/11819/1772530188196/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/X3/11819/1772530188196/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/X3/11819/1772530188196/knob-selector-184.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/X3/11819/1772530188196/upholstery-details-135.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/X3/11819/1772530188196/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/X3/11819/1772530188196/complete-storage-area-view-60.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/X3/11819/1772530188196/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/X3/11819/1772530188196/android-auto-(wired-wireless)-283.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/X3/11819/1772530188196/center-tunnel-with-attached-smartphone-123.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/X3-2025/11819/1718801538257/221_BMW-X_d7ccae.jpg"
+    ]
+  }
+}

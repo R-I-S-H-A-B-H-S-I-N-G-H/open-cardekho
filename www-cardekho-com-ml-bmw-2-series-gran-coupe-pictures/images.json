@@ -1,0 +1,39 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ml/bmw/2-series-gran-coupe/pictures",
+  "generatedAt": "2026-04-15T12:13:59.597Z",
+  "summary": {
+    "exterior": 8,
+    "interior": 8,
+    "colors": 4,
+    "total": 20
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/2-Series-Gran-Coupe/12171/1752747520096/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/2-Series-Gran-Coupe/12171/1752745804366/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/2-Series-Gran-Coupe/12171/1752745804366/exterior-image-167.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/2-Series-Gran-Coupe/12171/1752745804366/exterior-image-168.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/2-Series-Gran-Coupe/12171/1752745804366/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/2-Series-Gran-Coupe/12171/1752745804366/side-mirror-(glass)-92.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/2-Series-Gran-Coupe/12171/1752745804366/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/2-Series-Gran-Coupe/12171/1752745804366/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/2-Series-Gran-Coupe/12171/1752745904376/engine-50.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/2-Series-Gran-Coupe/12171/1752745904376/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/2-Series-Gran-Coupe/12171/1752745904376/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/2-Series-Gran-Coupe/12171/1752745904376/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/2-Series-Gran-Coupe/12171/1752745904376/front-armrest-185.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/2-Series-Gran-Coupe/12171/1752745904376/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/2-Series-Gran-Coupe/12171/1752745904376/apple-carplay-(wired-wireless)-284.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/2-Series-Gran-Coupe/12171/1752745904376/front-center-console-buttons-295.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/2-Series-Gran-Coupe/12171/1752745984886/Brooklyn-Grey-Metallic_b9bac0.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/2-Series-Gran-Coupe/12171/1752745984886/Alpine-White_e4e4e4.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/2-Series-Gran-Coupe/12171/1752745984886/M-Portimao-Blue-metallic_193579.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/2-Series-Gran-Coupe/12171/1752745984886/Black-Sapphire_181818.jpg"
+    ]
+  }
+}

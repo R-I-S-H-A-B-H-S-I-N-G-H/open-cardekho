@@ -1,0 +1,41 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ta/bmw/m4-competition/pictures",
+  "generatedAt": "2026-04-15T12:17:13.044Z",
+  "summary": {
+    "exterior": 8,
+    "interior": 4,
+    "colors": 10,
+    "total": 22
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M4-Competition/11702/1762778618869/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M4-Competition/11702/1716966048673/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M4-Competition/11702/1716966048673/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M4-Competition/11702/1716966048673/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M4-Competition/11702/1716966048673/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M4-Competition/11702/1716966048673/side-view-(right)-38.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M4-Competition/11702/1716966048673/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/M4-Competition/11702/1716966048673/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/M4-Competition/11702/1716965959217/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/M4-Competition/11702/1716965959217/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/M4-Competition/11702/1716965959217/front-armrest-185.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/M4-Competition/11702/1716965959217/rear-seats-52.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/M4-Competition/11702/1725007288521/225_M-Brooklyn-Grey-metallic_878c8f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/M4-Competition/11702/1725007288521/227_Skyscraper-Grey-metallic_383c41.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/M4-Competition/11702/1725007288521/230_M-Sao-Paulo-Yellow-solid_c9da63.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/M4-Competition/11702/1725007288521/228_BMW-Individual-Tanzanite-Blue-metallic_283a64.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/M4-Competition/11702/1725007288521/221_M-Toronto-Red-metallic_a10d00.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/M4-Competition/11702/1725007288521/223_M-Portimao-Blue-metallic_091b59.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/M4-Competition/11702/1725007288521/229_BMW-Individual-Dravit-Grey-metallic_353a3d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/M4-Competition/11702/1725007288521/224_M-Isle-of-Man-Green-metallic_004531.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/M4-Competition/11702/1725007288521/226_Aventurine-Red-metallic_53000c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/M4-Competition/11702/1725007288521/222_Black-Sapphire-metallic_070707.jpg"
+    ]
+  }
+}

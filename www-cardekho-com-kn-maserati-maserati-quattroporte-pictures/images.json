@@ -1,0 +1,48 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/kn/Maserati/Maserati_Quattroporte/pictures",
+  "generatedAt": "2026-04-15T12:09:51.128Z",
+  "summary": {
+    "exterior": 9,
+    "interior": 14,
+    "colors": 6,
+    "total": 29
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maserati/Quattroporte/7559/1769508897549/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maserati/Quattroporte/7556/1735977110526/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maserati/Quattroporte/7556/1735977110526/front-left-view-angle-116.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maserati/Quattroporte/7556/1735977110526/front-right-view-120.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maserati/Quattroporte/7556/1735977110526/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maserati/Quattroporte/7556/1735977110526/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maserati/Quattroporte/7556/1735977110526/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maserati/Quattroporte/7556/1735977110526/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maserati/Quattroporte/7556/1735977110526/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maserati/Quattroporte/7556/1735977049001/top-view-without-roof-190.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maserati/Quattroporte/7556/1735977049001/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maserati/Quattroporte/7556/1735977049001/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maserati/Quattroporte/7556/1735977049001/configuration-selector-knob-140.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maserati/Quattroporte/7556/1735977049001/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maserati/Quattroporte/7556/1735977049001/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maserati/Quattroporte/7556/1735977049001/cup-holders-(front)-66.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maserati/Quattroporte/7556/1735977049001/speakers-58.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maserati/Quattroporte/7556/1735977049001/entertainment-system-(rear)-143.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maserati/Quattroporte/7556/1735977049001/front-air-vents-144.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maserati/Quattroporte/7556/1735977049001/rear-air-vents-86.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maserati/Quattroporte/7556/1735977049001/pedals-82.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maserati/Quattroporte/7556/1735977049001/floor-mat-199.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maserati/Quattroporte/7556/1735977049001/interior-image-210.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Maserati/Quattroporte/7558/1582345070482/white_edeef0.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maserati/Quattroporte/7558/1582345070482/rebel-black_040507.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maserati/Quattroporte/7558/1582345070482/black_050505.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maserati/Quattroporte/7558/1582345070482/noble-blue_060d13.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maserati/Quattroporte/7558/1582345070482/blue-emotion_1f2d50.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maserati/Quattroporte/7558/1582345070482/grey_b8b9bd.jpg"
+    ]
+  }
+}

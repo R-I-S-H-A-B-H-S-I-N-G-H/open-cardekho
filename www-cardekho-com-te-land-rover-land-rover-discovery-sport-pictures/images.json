@@ -1,0 +1,38 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/te/Land_Rover/Land_Rover_Discovery_Sport/pictures",
+  "generatedAt": "2026-04-15T12:19:38.271Z",
+  "summary": {
+    "exterior": 9,
+    "interior": 5,
+    "colors": 5,
+    "total": 19
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Discovery-Sport/7575/1767783116820/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Discovery-Sport/7575/1705470002125/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Discovery-Sport/7575/1705470002125/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Discovery-Sport/7575/1705470002125/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Discovery-Sport/7575/1705470002125/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Discovery-Sport/7575/1705470002125/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Discovery-Sport/7575/1705470002125/door-handle-45.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Discovery-Sport/7575/1705470002125/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Land-Rover/Discovery-Sport/7575/1705470002125/front-fog-lamp-41.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Land-Rover/Discovery-Sport/7575/1705469964986/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Land-Rover/Discovery-Sport/7575/1705469964986/seats-(aerial-view)-53.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Land-Rover/Discovery-Sport/7575/1705469964986/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Land-Rover/Discovery-Sport/7575/1705469964986/upholstery-details-135.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Land-Rover/Discovery-Sport/7575/1705469964986/door-scuff-plate-202.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Discovery-Sport/7575/1764567375151/Firenze-Red_d81919.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Discovery-Sport/7575/1764567375151/Eiger-Grey_6b6b6d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Discovery-Sport/7575/1764567375151/Fuji-White_c9cac6.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Discovery-Sport/7575/1764567375151/Santorini-Black_141414.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Land-Rover/Discovery-Sport/7575/1764567375151/Varesine-Blue_242d37.jpg"
+    ]
+  }
+}

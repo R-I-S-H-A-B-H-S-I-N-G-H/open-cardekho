@@ -1,0 +1,50 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/hi/Renault/Renault_KWID/pictures",
+  "generatedAt": "2026-04-15T12:06:59.853Z",
+  "summary": {
+    "exterior": 10,
+    "interior": 14,
+    "colors": 7,
+    "total": 31
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Renault/KWID/12956/1758713208477/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Renault/KWID/12956/1758713208477/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Renault/KWID/12956/1758713208477/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Renault/KWID/12956/1758713208477/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Renault/KWID/12956/1758713208477/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Renault/KWID/12956/1758713208477/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Renault/KWID/12956/1758713208477/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Renault/KWID/12956/1758713208477/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Renault/KWID/12956/1758713208477/taillight-44.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Renault/KWID/12956/1758713208477/rear-view-mirror-courtesy-lamps-64.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Renault/KWID/12956/1758713140565/rear-view-mirror-courtesy-lamps-64.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Renault/KWID/12956/1758713140565/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Renault/KWID/12956/1758713140565/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Renault/KWID/12956/1758713140565/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Renault/KWID/12956/1758713140565/upholstery-details-135.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Renault/KWID/12956/1758713140565/boot-(open)-122.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Renault/KWID/12956/1758713140565/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Renault/KWID/12956/1758713140565/parking-camera-display-136.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Renault/KWID/12956/1758713140565/airbags-94.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Renault/KWID/12956/1758713140565/interior-image-207.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Renault/KWID/12956/1758713140565/interior-image-210.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Renault/KWID/12956/1758713140565/interior-image-211.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Renault/KWID/12956/1758713140565/interior-image-212.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Renault/KWID/12956/1758713140565/interior-image-213.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Renault/KWID/11071/1727246670445/228_fiery-red---dual-tone_960403_151419.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Renault/KWID/7428/1718018735740/228_Metal-Mustard_ffc566_2a2e32.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Renault/KWID/7428/1718018735740/226_Moonlight-Silver_b4b3b9_2a2e32.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Renault/KWID/7428/1718018004192/223_Moonlight-Silver_94999c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Renault/KWID/7428/1718018004192/225_Zanskar-Blue_017396.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Renault/KWID/7428/1718018735740/227_Zanskar-Blue_044f6e_2a2e32.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Renault/KWID/11071/1727246670445/229_ice-cool-white---dual-tone_d8d7dc_151419.jpg"
+    ]
+  }
+}

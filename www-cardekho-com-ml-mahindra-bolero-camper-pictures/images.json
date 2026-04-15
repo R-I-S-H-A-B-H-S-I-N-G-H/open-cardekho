@@ -1,0 +1,20 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ml/mahindra/bolero-camper/pictures",
+  "generatedAt": "2026-04-15T12:15:01.700Z",
+  "summary": {
+    "exterior": 1,
+    "interior": 0,
+    "colors": 1,
+    "total": 2
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mahindra/Bolero-Camper/8806/1769596921534/front-left-side-47.jpg"
+    ],
+    "interior": [],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Mahindra/Bolero-Camper/8805/1644241603405/221_brown_866d59.jpg"
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/lotus/emeya/pictures",
+  "generatedAt": "2026-04-15T12:12:43.358Z",
+  "summary": {
+    "exterior": 10,
+    "interior": 6,
+    "colors": 6,
+    "total": 22
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lotus/Emeya/12346/1769506745349/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lotus/Emeya/12346/1738127690041/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lotus/Emeya/12346/1738127690041/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lotus/Emeya/12346/1738127690041/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lotus/Emeya/12346/1750053461395/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lotus/Emeya/12346/1750053461395/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lotus/Emeya/12346/1750053461395/exterior-image-167.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lotus/Emeya/12346/1738127690041/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lotus/Emeya/12346/1738127690041/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Lotus/Emeya/12346/1738127690041/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lotus/Emeya/12346/1738127782386/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lotus/Emeya/12346/1738127782386/rear-view-mirror-courtesy-lamps-64.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lotus/Emeya/12346/1738127782386/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lotus/Emeya/12346/1738127782386/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lotus/Emeya/12346/1738127782386/center-console-55.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Lotus/Emeya/12346/1738127782386/glovebox-(closed)-129.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Lotus/Emeya/12346/1738126635512/224_Stellar-Black_292b2a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lotus/Emeya/12346/1738126635512/222_Fireglow-Orange_cf542a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lotus/Emeya/12346/1738126635512/225_Kaimu-Grey_8c8982.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lotus/Emeya/12346/1738126635512/223_Akoya-White_cdccca.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lotus/Emeya/12346/1738126635512/221_Solar-Yellow_cebb00.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Lotus/Emeya/12346/1738126635512/226_Boreal-Grey_b1bdb1.jpg"
+    ]
+  }
+}

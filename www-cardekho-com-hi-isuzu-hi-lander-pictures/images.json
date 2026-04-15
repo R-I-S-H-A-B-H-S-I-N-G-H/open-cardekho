@@ -1,0 +1,37 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/hi/isuzu/hi-lander/pictures",
+  "generatedAt": "2026-04-15T12:07:41.685Z",
+  "summary": {
+    "exterior": 4,
+    "interior": 8,
+    "colors": 6,
+    "total": 18
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/Hi-Lander/9888/1768896503880/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/Hi-Lander/9888/1681731803455/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/Hi-Lander/9888/1681731803455/door-handle-45.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Isuzu/Hi-Lander/9888/1681731803455/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Isuzu/Hi-Lander/9888/1681731716931/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Isuzu/Hi-Lander/9888/1681731716931/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Isuzu/Hi-Lander/9888/1681731716931/front-armrest-185.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Isuzu/Hi-Lander/9888/1681731716931/key-79.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Isuzu/Hi-Lander/9888/1681731716931/center-tunnel-with-attached-smartphone-123.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Isuzu/Hi-Lander/9888/1681731716931/airbags-94.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Isuzu/Hi-Lander/9888/1750141055217/interior-image-207.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Isuzu/Hi-Lander/9888/1750141055217/interior-image-208.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Isuzu/Hi-Lander/9888/Isuzu-Hi-Lander-4x2-MT/1682315919548/224_Galena-Grey_70757b.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Isuzu/Hi-Lander/9888/Isuzu-Hi-Lander-4x2-MT/1682315919548/222_Splash-White_dbd7d7.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Isuzu/Hi-Lander/9888/Isuzu-Hi-Lander-4x2-MT/1682315919548/227_Nautilus-Blue_224e9a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Isuzu/Hi-Lander/9888/Isuzu-Hi-Lander-4x2-MT/1682315919548/226_Red-Spinel-Mica_883539.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Isuzu/Hi-Lander/9888/Isuzu-Hi-Lander-4x2-MT/1682315919548/223_Black-Mica_131415.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Isuzu/Hi-Lander/9888/Isuzu-Hi-Lander-4x2-MT/1682315919548/225_Silver-Metallic_afb3b6.jpg"
+    ]
+  }
+}

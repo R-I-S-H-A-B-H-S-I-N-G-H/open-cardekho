@@ -1,0 +1,42 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/kn/bmw/i4/pictures",
+  "generatedAt": "2026-04-15T12:10:13.652Z",
+  "summary": {
+    "exterior": 9,
+    "interior": 10,
+    "colors": 4,
+    "total": 23
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/i4/9693/1762776805472/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/i4/9693/1696397460058/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/i4/9693/1696397460058/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/i4/9693/1696397460058/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/i4/9693/1696397460058/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/i4/9693/1696397460058/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/i4/9693/1696397460058/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/i4/9693/1696397460058/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/BMW/i4/9693/1696397460058/headlight-43.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/i4/9693/1696397398898/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/i4/9693/1696397398898/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/i4/9693/1696397398898/steering-controls-138.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/i4/9693/1696397398898/configuration-selector-knob-140.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/i4/9693/1696397398898/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/i4/9693/1696397398898/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/i4/9693/1696397398898/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/i4/9693/1696397398898/speakers-58.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/i4/9693/1696397398898/front-air-vents-144.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/BMW/i4/9693/1696397398898/door-controls-40.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/i4/9693/1718256430948/223_Brooklyn-Grey-metallic_798283.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/i4/9693/1718256430948/224_Mineral-White_d9d9d9.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/i4/9693/1718256430948/221_Portimao-Blue-metallic_12245b.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/BMW/i4/9693/1718256430948/222_Black-Sapphire_050706.jpg"
+    ]
+  }
+}

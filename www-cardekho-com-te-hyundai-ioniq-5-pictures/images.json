@@ -1,0 +1,51 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/te/hyundai/ioniq-5/pictures",
+  "generatedAt": "2026-04-15T12:20:32.204Z",
+  "summary": {
+    "exterior": 13,
+    "interior": 15,
+    "colors": 4,
+    "total": 32
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/IONIQ-5/8983/1762430808343/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/IONIQ-5/8983/1650947975060/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/IONIQ-5/8983/1671606089261/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/IONIQ-5/8983/1749290544866/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/IONIQ-5/8983/1671606089261/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/IONIQ-5/8983/1749290544866/exterior-image-168.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/IONIQ-5/8983/1671606089261/exterior-image-169.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/IONIQ-5/8983/1671606089261/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/IONIQ-5/8983/1671606089261/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/IONIQ-5/8983/1671606089261/side-mirror-(glass)-92.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/IONIQ-5/8983/1671606089261/door-handle-45.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/IONIQ-5/8983/1671606089261/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Hyundai/IONIQ-5/8983/1671606089261/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/IONIQ-5/8983/1712580280803/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/IONIQ-5/8983/1712580280803/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/IONIQ-5/8983/1712580280803/steering-controls-138.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/IONIQ-5/8983/1712580280803/configuration-selector-knob-140.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/IONIQ-5/8983/1712580280803/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/IONIQ-5/8983/1712580280803/seats-(aerial-view)-53.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/IONIQ-5/8983/1712580280803/front-armrest-185.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/IONIQ-5/8983/1712580280803/center-console-55.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/IONIQ-5/8983/1712580280803/cup-holders-(front)-66.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/IONIQ-5/8983/1712580280803/glovebox-(closed)-129.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/IONIQ-5/8983/1650886821863/seats-(turned-over)-113.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/IONIQ-5/8983/1712580280803/ac-controls-151.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/IONIQ-5/8983/1712580280803/front-air-vents-144.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/IONIQ-5/8983/1712580280803/door-controls-40.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Hyundai/IONIQ-5/8983/1712580280803/pedals-82.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/IONIQ-5/8983/1712573584631/223_Gravity-gold-matte_918a7f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/IONIQ-5/8983/1712573584631/221_Midnight-black-pearl_303132.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/IONIQ-5/8983/1712573584631/222_Optic-white_bcbfbf.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Hyundai/IONIQ-5/8983/1712573584631/224_Titan-grey_494a4b.jpg"
+    ]
+  }
+}

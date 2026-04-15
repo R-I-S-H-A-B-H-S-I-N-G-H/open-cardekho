@@ -1,0 +1,43 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/te/mg/astor/pictures",
+  "generatedAt": "2026-04-15T12:21:54.393Z",
+  "summary": {
+    "exterior": 9,
+    "interior": 9,
+    "colors": 6,
+    "total": 24
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Astor/11413/1762752659543/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Astor/11413/1719383205969/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Astor/11413/1742471124078/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Astor/11413/1742471124078/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Astor/11413/1742471124078/exterior-image-167.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Astor/11413/1719383205969/exterior-image-168.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Astor/11413/1742471124078/exterior-image-169.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Astor/11413/1719383205969/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/MG/Astor/11413/1719383205969/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Astor/11413/1719382938410/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Astor/11413/1719382938410/rear-view-mirror-courtesy-lamps-64.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Astor/11413/1719382938410/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Astor/11413/1719382938410/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Astor/11413/1749880951707/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Astor/11413/1719382938410/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Astor/11413/1719382938410/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Astor/11413/1719382938410/wireless-charging-pad-206.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/MG/Astor/11413/1749880951707/interior-image-207.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/MG/Astor/11417/1705399293962/221_HAVANA-GREY_82838c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/MG/Astor/11413/1718186922255/226_DUAL-TONE-WHITE-&-BLACK_c4c7d1.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/MG/Astor/11417/1705399293962/222_STARRY-BLACK_141414.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/MG/Astor/11417/1705399293962/224_AURORA-SILVER_6a6d7a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/MG/Astor/11417/1705399293962/225_GLAZE-RED_8c2e30.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/MG/Astor/11417/1705399293962/223_CANDY-WHITE_dddce1.jpg"
+    ]
+  }
+}

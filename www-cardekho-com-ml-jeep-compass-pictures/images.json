@@ -1,0 +1,49 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ml/jeep/compass/pictures",
+  "generatedAt": "2026-04-15T12:14:39.959Z",
+  "summary": {
+    "exterior": 7,
+    "interior": 15,
+    "colors": 8,
+    "total": 30
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jeep/Compass/10938/1772782142501/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jeep/Compass/10938/1772782142501/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jeep/Compass/10938/1772782142501/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jeep/Compass/10938/1772782142501/exterior-image-172.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jeep/Compass/10938/1772782142501/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jeep/Compass/10938/1772782142501/taillight-44.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Jeep/Compass/10938/1772782142501/hill-assist-161.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Compass/10938/1772782172305/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Compass/10938/1772782172305/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Compass/10938/1772782172305/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Compass/10938/1772782172305/front-seats-(passenger-view)-88.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Compass/10938/1772782172305/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Compass/10938/1772782172305/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Compass/10938/1772782172305/glovebox-(closed)-129.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Compass/10938/1772782172305/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Compass/10938/1772782172305/parking-camera-display-136.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Compass/10938/1772782172305/360-camera-view-285.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Compass/10938/1772782172305/ac-controls-151.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Compass/10938/1772782172305/sun-roof-moon-roof-81.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Compass/10938/1772782172305/wireless-charging-pad-206.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Compass/10938/1772782172305/ventilated-seat-close-up-305.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Jeep/Compass/10938/1772782172305/airbags-94.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Jeep/Compass/10938/1772782095596/Grigio-Magnesio-_383838.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Jeep/Compass/11382/1709029391172/222_Galaxy-Blue_4D4E5C.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Jeep/Compass/11382/1709029391172/221_Pearl-White_DEDEDE.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Jeep/Compass/11382/1709029391172/226_Brilliant-Black_3E3E3E.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Jeep/Compass/11382/1709029391172/224_Grigo-Magnesio-Grey_7D7D7D.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Jeep/Compass/11382/1709029391172/225_Exotica-Red_AD4345.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Jeep/Compass/11382/1709029391172/223_Techno-Metallic-Green_404B47.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Jeep/Compass/11382/1709029391172/227_Silvery-Moon_BFBBB8.jpg"
+    ]
+  }
+}

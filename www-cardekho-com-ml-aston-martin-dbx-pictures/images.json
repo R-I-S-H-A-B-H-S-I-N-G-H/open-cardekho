@@ -1,0 +1,65 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ml/aston-martin/dbx/pictures",
+  "generatedAt": "2026-04-15T12:13:48.326Z",
+  "summary": {
+    "exterior": 13,
+    "interior": 3,
+    "colors": 30,
+    "total": 46
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/DBX/6695/1769509254259/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/DBX/9386/1676270378012/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/DBX/9386/1676270378012/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/DBX/9386/1676270378012/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/DBX/9386/1676270378012/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/DBX/9386/1750050374137/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/DBX/9386/1750050374137/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/DBX/9386/1676270378012/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/DBX/9386/1750050374137/exterior-image-167.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/DBX/9386/1676270378012/exterior-image-168.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/DBX/9386/1750050374137/exterior-image-169.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/DBX/9386/1676270378012/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/DBX/9386/1676270378012/front-fog-lamp-41.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Aston-Martin/DBX/9386/1676271896471/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Aston-Martin/DBX/9386/1676271896471/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Aston-Martin/DBX/9386/1676271896471/speakers-58.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/9386/1664874711971/244_Plasma-Blue_172f49.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/6695/1644554068485/221_Royal-Indigo_0b0a10.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/9386/1664874711971/251_Lime-Essence_66732b.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/6695/1644554068485/224_Satin-Golden-Saffron_4b3422.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/6695/1644554068485/228_Iridescent-Emerald_243228.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/9386/1664874711971/245_Onyx-Black_424b54.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/9386/1664874711971/248_Magnetic-Silver_2e3235.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/9386/1664874711971/257_Hyper-Red_590f0e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/6695/1644554068485/229_Elwood-Blue_1c4c72.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/9386/1664874711971/224_Ultramarine-Black_0e0a09.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/9386/1664874711971/233_Satin-Xenon-Grey_30353b.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/9386/1664874711971/222_Xenon-Grey_4d5a63.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/9386/1664874711971/256_Ion-Blue_0d1a3a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/6695/1644554068485/225_Cosmos-Orange_63221e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/6695/1644554068485/231_Jet-Black_0c0b09.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/9386/1664874711971/225_Ultra-Yellow_867c01.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/9386/1664874711971/226_Titanium-Grey_1e1f19.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/9386/1664874711971/259_Frosted-Glass-Blue_374f67.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/6695/1644554068485/226_Supernova-Red_3a0b0e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/6695/1644554068485/222_Platinum-White_757d80.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/9386/1664874711971/253_Kermit-Green_285200.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/9386/1664874711971/252_Lightning-Silver_5c6874.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/6695/1644554068485/227_Satin-Lime-Essence_76863f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/6695/1644554068485/223_Spirit-Silver_87939f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/9386/1664874711971/250_Liquid-Crimson_483e49.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/9386/1664874711971/249_Lunar-White_71818e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/9386/1664874711971/258_Golden-Saffron_613b14.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/6695/1644554068485/230_Satin-Titanium-Grey_57605d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/9386/1664874711971/271_Apex-Grey_3c454c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Aston-Martin/DBX/9386/1664874711971/239_Satin-Jet-Black_1b1f22.jpg"
+    ]
+  }
+}

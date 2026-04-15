@@ -1,0 +1,35 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/te/vayve-mobility/eva/pictures",
+  "generatedAt": "2026-04-15T12:22:35.053Z",
+  "summary": {
+    "exterior": 5,
+    "interior": 5,
+    "colors": 6,
+    "total": 16
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Vayve-Mobility/Eva/12372/1769065828049/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Vayve-Mobility/Eva/9679/1738309894961/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Vayve-Mobility/Eva/9679/1738309894961/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Vayve-Mobility/Eva/9679/1738047258852/gas-cap-(open)-77.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Vayve-Mobility/Eva/9679/1737214352028/hill-assist-161.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Vayve-Mobility/Eva/9679/1737214321691/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Vayve-Mobility/Eva/9679/1737214321691/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Vayve-Mobility/Eva/9679/1737214321691/parking-camera-display-136.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Vayve-Mobility/Eva/9679/1737214321691/sun-roof-moon-roof-81.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Vayve-Mobility/Eva/9679/1737214321691/airbags-94.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Vayve-Mobility/Eva/9679/1737214417671/226_Azure-Horizon_4a708c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Vayve-Mobility/Eva/9679/1737214417671/221_Sizzling-Ruby_b5000a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Vayve-Mobility/Eva/9679/1737214417671/222_Platinum-Drift_6d6e7c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Vayve-Mobility/Eva/9679/1737214417671/225_Blush-Rose_af5f5a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Vayve-Mobility/Eva/9679/1737214417671/224_Charcoal-grey_4a4a4a.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Vayve-Mobility/Eva/9679/1737214417671/223_Luminous-White_b6b6b6.jpg"
+    ]
+  }
+}

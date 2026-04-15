@@ -1,0 +1,56 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/te/mini/cooper-s/pictures",
+  "generatedAt": "2026-04-15T12:22:00.322Z",
+  "summary": {
+    "exterior": 11,
+    "interior": 16,
+    "colors": 10,
+    "total": 37
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Cooper-S/11777/1769679331815/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Cooper-S-2024/11777/1718087820271/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Cooper-S-2024/11777/1718087820271/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Cooper-S-2024/11777/1718087820271/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Cooper-S-2024/11777/1718087820271/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Cooper-S-2024/11777/1718087820271/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Cooper-S/12341/1737274449004/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Cooper-S/12341/1737274449004/antenna-80.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Cooper-S/12341/1737274449004/rear-wiper-134.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Cooper-S-2024/11777/1718087820271/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mini/Cooper-S-2024/11777/1718087820271/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-S-2024/11777/1718087878647/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-S/12341/1737274497052/right-corner-front-view-137.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-S/12341/1737274497052/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-S/12341/1737274497052/steering-controls-138.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-S/12341/1737274497052/configuration-selector-knob-140.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-S-2024/11777/1718087878647/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-S/12341/1737274497052/seat-adjustments-control-65.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-S/12341/1737274497052/front-armrest-185.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-S-2024/11777/1718087878647/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-S/12341/1737274497052/center-console-55.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-S/12341/1737274497052/cup-holders-(front)-66.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-S/12341/1737274497052/glovebox-(closed)-129.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-S/12341/1737274497052/ac-controls-151.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-S/12341/1737274497052/front-air-vents-144.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-S/12341/1737274497052/pedals-82.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mini/Cooper-S/12341/1737274497052/wireless-charging-pad-206.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Mini/Cooper-S/11777/1725357521193/MELTING-SILVER-III_939391.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mini/Cooper-S-2024/11777/1718088150715/225_Blazing-Blue_09297e_ededed.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mini/Cooper-S/11777/1725357521193/ICY-SUNSHINE-BLUE_1b446f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mini/Cooper-S-2024/11777/1718088150715/223_British-Racing-Green_00563b_353535.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mini/Cooper-S-2024/11777/1718088150715/224_Sunny-Side-Yellow_e5cd1b_353535.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mini/Cooper-S/11777/1725357521193/NANUQ-WHITE_f1f1f1.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mini/Cooper-S/11777/1725358854445/OCEAN-WAVE-GREEN_a6bdb1.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mini/Cooper-S/11777/1725357521193/MIDNIGHT-BLACK-II_100e0e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mini/Cooper-S-2024/11777/1718088150715/222_Chilli-Red-II_a90000_353535.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mini/Cooper-S/11777/1725357521193/INDIGO-SUNSET-BLUE_1e2b3b.jpg"
+    ]
+  }
+}

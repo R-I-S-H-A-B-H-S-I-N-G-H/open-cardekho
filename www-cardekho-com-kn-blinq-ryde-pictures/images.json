@@ -1,0 +1,36 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/kn/blinq/ryde/pictures",
+  "generatedAt": "2026-04-15T12:10:10.227Z",
+  "summary": {
+    "exterior": 3,
+    "interior": 4,
+    "colors": 10,
+    "total": 17
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Blinq/RYDE/13465/1775225286209/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Blinq/RYDE/13465/1775225469424/exterior-image-172.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Blinq/RYDE/13465/1775225469424/grille-97.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Blinq/RYDE/13465/1775225440309/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Blinq/RYDE/13465/1775225440309/dashboard-controls-262.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Blinq/RYDE/13465/1775225440309/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Blinq/RYDE/13465/1775225440309/seats-(aerial-view)-53.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Blinq/RYDE/13465/1775451302935/Sober-Green_275931.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Blinq/RYDE/13465/1775451302935/Amber-Orange_a95724.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Blinq/RYDE/13465/1775451302935/mocha-dust_a29188.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Blinq/RYDE/13465/1775451302935/Rosso_70272c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Blinq/RYDE/13465/1775451302935/Gunmetal_5c6265.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Blinq/RYDE/13465/1775451302935/Metallic-yellow_abad39.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Blinq/RYDE/13465/1775451302935/Alpine_1f647f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Blinq/RYDE/13465/1775451302935/Blur-Black_292d32.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Blinq/RYDE/13465/1775451302935/Mehendi_455235.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Blinq/RYDE/13465/1775451302935/Lunar-silver_adb8be.jpg"
+    ]
+  }
+}

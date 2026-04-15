@@ -1,0 +1,43 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ml/ferrari/849-testarossa/pictures",
+  "generatedAt": "2026-04-15T12:14:18.631Z",
+  "summary": {
+    "exterior": 11,
+    "interior": 5,
+    "colors": 8,
+    "total": 24
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/849-Testarossa/13325/1771419081130/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/849-Testarossa/13325/1771415560905/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/849-Testarossa/13325/1771415560905/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/849-Testarossa/13325/1771415560905/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/849-Testarossa/13325/1771415560905/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/849-Testarossa/13325/1771415560905/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/849-Testarossa/13325/1771415560905/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/849-Testarossa/13325/1771415560905/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/849-Testarossa/13325/1771415560905/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/849-Testarossa/13325/1771415560905/exhaust-pipe-76.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/849-Testarossa/13325/1771415560905/engine-50.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/849-Testarossa/13325/1771415600618/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/849-Testarossa/13325/1771415600618/right-corner-front-view-137.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/849-Testarossa/13325/1771415600618/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/849-Testarossa/13325/1771415600618/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/849-Testarossa/13325/1771415600618/front-seats-(passenger-view)-88.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/849-Testarossa/13325/1773398417859/nero-ds-1250_111214.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/849-Testarossa/13325/1773398417859/rosso-mugello--325_71181e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/849-Testarossa/13325/1773398417859/w-b-bianco-avus-100_dededc.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/849-Testarossa/13325/1773398417859/w-b-blu-pozzi-520_282b32.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/849-Testarossa/13325/1773398417859/rosso-corsa-ds-322_d1352c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/849-Testarossa/13325/1773398417859/rosso-scuderia_e9422e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/849-Testarossa/13325/1773398417859/grigio-scuro-792_3e4243.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/849-Testarossa/13325/1773398417859/giallo-modena-ds-4305_ccb035.jpg"
+    ]
+  }
+}

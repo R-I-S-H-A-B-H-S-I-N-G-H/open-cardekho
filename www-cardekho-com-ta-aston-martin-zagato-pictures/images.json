@@ -1,0 +1,36 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ta/aston-martin/zagato/pictures",
+  "generatedAt": "2026-04-15T12:00:18.759Z",
+  "summary": {
+    "exterior": 14,
+    "interior": 4,
+    "colors": 0,
+    "total": 18
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-Zagato/2359/1548138495717/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-Zagato/2359/1548138495717/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-Zagato/2359/1548138495717/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-Zagato/2359/1548138495717/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-Zagato/2359/1548138495717/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-Zagato/2359/1548138495717/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-Zagato/2359/1548138495717/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-Zagato/2359/1548138495717/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-Zagato/2359/1548138495717/exterior-image-167.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-Zagato/2359/1548138495717/exterior-image-168.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-Zagato/2359/1548138495717/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-Zagato/2359/1548138495717/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-Zagato/2359/1548138495717/front-fog-lamp-41.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Aston-Martin/Aston-Martin-Zagato/2359/1548138495717/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Aston-Martin/Aston-Martin-Zagato/2359/1548138377522/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Aston-Martin/Aston-Martin-Zagato/2359/1548138377522/ac-controls-151.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Aston-Martin/Aston-Martin-Zagato/2359/1548138377522/front-air-vents-144.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Aston-Martin/Aston-Martin-Zagato/2359/1548138377522/interior-image-208.jpg"
+    ],
+    "colors": []
+  }
+}

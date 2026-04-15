@@ -1,0 +1,69 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ml/tata/tigor/pictures",
+  "generatedAt": "2026-04-15T12:16:12.755Z",
+  "summary": {
+    "exterior": 24,
+    "interior": 21,
+    "colors": 5,
+    "total": 50
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor/10670/1767964333729/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor/10670/1767964333729/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor/10670/1767964333729/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor/10670/1738151234612/side-view-(right)-38.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor/10670/1767964333729/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor/10670/1741334087697/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor/10670/1741334087697/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor/10670/1767964333729/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor/10670/1767964333729/front-wiper-96.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor/10670/1767964333729/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor/10670/1767964333729/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor/10670/1767964333729/side-mirror-(glass)-92.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor/10670/1767964333729/door-handle-45.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor/10670/1767964333729/fuel-lid-closed-227.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor/10670/1767964333729/antenna-80.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor/10670/1767964333729/rear-bumper-234.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor/10670/1767964333729/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor/10670/1767964333729/front-fog-lamp-41.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor/10670/1767964333729/taillight-44.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor/10670/1767964333729/front-grill---logo-98.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor/10670/1767964333729/engine-50.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor/10670/1767964333729/complete-storage-area-view-60.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor/10670/1767964333729/abs-working-160.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Tata/Tigor/10670/1767964333729/hill-assist-161.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor/10670/1767964415522/side-mirror-(glass)-92.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor/10670/1767964415522/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor/10670/1767964415522/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor/10670/1767964415522/configuration-selector-knob-140.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor/10670/1767964415522/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor/10670/1767964415522/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor/10670/1767964415522/seats-(aerial-view)-53.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor/10670/1767964415522/driver-seat-controls-272.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor/10669/1738151163346/seat-adjustments-control-65.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor/10670/1767964415522/front-armrest-185.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor/10670/1767964415522/rear-seats-with-arm-rest-193.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor/10670/1767964415522/center-console-55.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor/10670/1767964415522/boot-(open)-122.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor/10670/1767964415522/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor/10670/1767964415522/apple-carplay-(wired-wireless)-284.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor/10670/1767964415522/parking-camera-display-136.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor/10670/1767964415522/speakers-58.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor/10670/1767964415522/ignition-start-stop-button-142.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor/10670/1767964415522/center-tunnel-with-attached-smartphone-123.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor/10670/1767964415522/airbags-94.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Tata/Tigor/10670/1767964415522/child-seat-201.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Tata/Tigor/10670/1738151850559/222_Meteor-Bronze_4a3416.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Tata/Tigor/10670/1738151850559/225_Pristine-White_cecece.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Tata/Tigor/10670/1738151850559/221_Supernova-Copper_662823.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Tata/Tigor/10670/1738151850559/224_Arizona-Blue_171f3c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Tata/Tigor/10670/1738151850559/223_Daytona-Grey_2d2d2d.jpg"
+    ]
+  }
+}

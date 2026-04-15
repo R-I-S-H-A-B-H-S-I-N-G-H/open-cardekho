@@ -1,0 +1,41 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/te/mercedes-benz/maybach-eqs-suv/pictures",
+  "generatedAt": "2026-04-15T12:21:50.536Z",
+  "summary": {
+    "exterior": 10,
+    "interior": 6,
+    "colors": 6,
+    "total": 22
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/Maybach-EQS-SUV/9898/1763535819468/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/Maybach-EQS/9898/1725531511475/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/Maybach-EQS/9898/1725531511475/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/Maybach-EQS/9898/1725531511475/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/Maybach-EQS/9898/1725531511475/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/Maybach-EQS/9898/1725531511475/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/Maybach-EQS/9898/1725531511475/side-view-(right)-38.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/Maybach-EQS/9898/1725531511475/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/Maybach-EQS/9898/1725531511475/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Mercedes-Benz/Maybach-EQS/9898/1725531511475/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/Maybach-EQS/9898/1725531480862/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/Maybach-EQS/9898/1725531480862/right-corner-front-view-137.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/Maybach-EQS/9898/1725531480862/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/Maybach-EQS/9898/1725531480862/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/Maybach-EQS/9898/1725531480862/rear-seats-52.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Mercedes-Benz/Maybach-EQS/9898/1725531480862/center-console-55.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/Maybach-EQS/9898/1725531823275/227_Selenite-Grey_5a6163.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/Maybach-EQS/9898/1725531823275/226_High-Tech-Silver_c9d4da.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/Maybach-EQS/9898/1725531823275/225_Velvet-Brown_726254.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/Maybach-EQS/9898/1725531823275/223_Sodalite-Blue_314260.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/Maybach-EQS/9898/1725531823275/224_Obsidian-Black_292929.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Mercedes-Benz/Maybach-EQS/9898/1725531823275/222_Emerald-Green_232e2e.jpg"
+    ]
+  }
+}

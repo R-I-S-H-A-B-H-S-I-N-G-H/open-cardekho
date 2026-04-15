@@ -1,0 +1,45 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/kn/toyota/glanza/pictures",
+  "generatedAt": "2026-04-15T12:12:21.284Z",
+  "summary": {
+    "exterior": 10,
+    "interior": 11,
+    "colors": 5,
+    "total": 26
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Glanza/10231/1767782580969/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Glanza/10231/1686812796183/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Glanza/10231/1686812796183/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Glanza/10231/1741416582468/exterior-image-167.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Glanza/10231/1686812796183/exterior-image-168.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Glanza/10231/1686812796183/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Glanza/10231/1686812796183/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Glanza/10231/1686812796183/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Glanza/10231/1686812796183/taillight-44.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Toyota/Glanza/10231/1686812796183/hill-assist-161.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Glanza/10231/1686812708424/steering-controls-138.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Glanza/10231/1686812708424/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Glanza/10231/1686812708424/door-view-of-driver-seat-51.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Glanza/10231/1686812708424/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Glanza/10231/1686812708424/parking-camera-display-136.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Glanza/10231/1686812708424/front-air-vents-144.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Glanza/10231/1686812708424/rear-air-vents-86.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Glanza/10231/1686812708424/airbags-94.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Glanza/10231/1686812708424/floor-mat-199.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Glanza/10231/1749727612639/interior-image-207.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Toyota/Glanza/10231/1749727612639/interior-image-208.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Toyota/Glanza/10231/1686812872137/222_enticing-silver_5f5e63.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Toyota/Glanza/10231/1686812872137/224_insta-blue_1a2d60.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Toyota/Glanza/10231/1686812872137/223_gaming-grey_484848.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Toyota/Glanza/10231/1686812872137/221_sportin-red_5e2020.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Toyota/Glanza/10231/1686812872137/225_cafe-white_d0d0d0.jpg"
+    ]
+  }
+}

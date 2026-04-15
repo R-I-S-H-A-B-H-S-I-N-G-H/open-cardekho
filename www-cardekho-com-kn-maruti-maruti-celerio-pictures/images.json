@@ -1,0 +1,43 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/kn/Maruti/Maruti_Celerio/pictures",
+  "generatedAt": "2026-04-15T12:09:44.140Z",
+  "summary": {
+    "exterior": 8,
+    "interior": 9,
+    "colors": 7,
+    "total": 24
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Celerio/10355/1762857367030/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Celerio/10355/1743399880458/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Celerio/10355/1743399880458/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Celerio/10355/1743399880458/grille-97.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Celerio/10355/1743399880458/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Celerio/10355/1743399880458/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Celerio/10355/1743399880458/headlight-43.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Maruti/Celerio/10355/1743399880458/taillight-44.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Celerio/10355/1743399919443/engine-50.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Celerio/10355/1743399919443/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Celerio/10355/1743399919443/right-corner-front-view-137.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Celerio/10355/1743399919443/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Celerio/10355/1743399919443/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Celerio/10355/1743399919443/seats-(aerial-view)-53.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Celerio/10355/1743399919443/ignition-start-stop-button-142.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Celerio/10355/1743399919443/airbags-94.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Maruti/Celerio/10355/1743399919443/interior-image-207.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Celerio/10355/1738642413023/Matallic-Glistring-Grey_5f5f5f.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Celerio/10355/1738642413023/solid-fire-red_bc2824.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Celerio/10355/1738642413023/Pearl-Artic-White_d8dadc.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Celerio/10355/1738642413023/Pearl-Caffirne-Brown_5a2d1d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Celerio/10355/1738642413023/Matallic-Silky-Silver_c0c0c0.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Celerio/10355/1738642413023/Pearl-Blusih-Black_2f3140.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Maruti/Celerio/10355/1738642413023/Matallic-Speedy-Blue_1f3eb1.jpg"
+    ]
+  }
+}

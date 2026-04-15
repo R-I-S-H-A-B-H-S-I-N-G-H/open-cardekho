@@ -1,0 +1,69 @@
+{
+  "title": "Cardekho Car Image Gallery",
+  "sourceUrl": "https://www.cardekho.com/ta/ferrari/roma/pictures",
+  "generatedAt": "2026-04-15T12:17:27.301Z",
+  "summary": {
+    "exterior": 13,
+    "interior": 11,
+    "colors": 26,
+    "total": 50
+  },
+  "images": {
+    "exterior": [
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Roma/7857/1770881485363/front-left-side-47.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Roma/7857/1591680935117/front-view-118.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Roma/7857/1591680935117/side-view-(left)-90.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Roma/7857/1591680935117/rear-left-view-121.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Roma/7857/1591680935117/rear-view-119.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Roma/7857/1591680935117/rear-right-side-48.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Roma/7857/1591680935117/exterior-image-164.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Roma/7857/1591680935117/exterior-image-165.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Roma/7857/1591680935117/exterior-image-166.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Roma/7857/1591680935117/exterior-image-167.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Roma/7857/1591680935117/wheel-42.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Roma/7857/1591680935117/side-mirror-(body)-93.jpg",
+      "https://stimg.cardekho.com/images/carexteriorimages/930x620/Ferrari/Roma/7857/1591680935117/headlight-43.jpg"
+    ],
+    "interior": [
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/Roma/7857/1591681134569/engine-50.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/Roma/7857/1591681134569/dashboard-59.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/Roma/7857/1591681134569/steering-wheel-54.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/Roma/7857/1591681134569/steering-controls-138.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/Roma/7857/1591681134569/configuration-selector-knob-140.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/Roma/7857/1591681134569/instrument-cluster-62.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/Roma/7857/1591681134569/gear-shifter-87.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/Roma/7857/1591681134569/seat-headrest-200.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/Roma/7857/1591681134569/infotainment-system-main-menu-183.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/Roma/7857/1591681134569/interior-image-207.jpg",
+      "https://stimg.cardekho.com/images/carinteriorimages/930x620/Ferrari/Roma/7857/1591681134569/interior-image-208.jpg"
+    ],
+    "colors": [
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1593841367872/230_AVORIO_c0bbaf.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1675254829244/223_Rosso-Ferrari-F1-75_801523.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1675254829244/221_Blu-Pozzi_3a5276.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1593841367872/221_GRIGIO-FERRO_8c9bb1.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1675254829244/222_Bianco-Avus_d4d8e1.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1593841367872/238_GRIGIO-TITANIO-METALL_707c8c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1593841367872/237_GRIGIO-SILVERSTONE_60718d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1593841367872/227_verde-british_2a3831.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1593841367872/240_GRIGIO-ALLOY_b7cbd9.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1675254829244/224_Blu-Roma_4a6590.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1593841367872/224_ble-swaters_27282c.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1593841367872/234_BLU-MIRABEAU_436ea5.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1593841367872/226_blu-scozia_7d94ad.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1593841367872/241_GRIGIO-INGRID_a9ad95.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1593841367872/239_ARGENTO-NURBURG%C2%ADRING_c7d1db.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1593841367872/232_ROSSO-DINO_59201d.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1593841367872/229_CANNA-DI-FUCILE_3f5177.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1593841367872/242_NERO_6d85a0.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1593841367872/236_NERO-DAYTONA_171719.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1593841367872/231_ROSSO-FIORANO_2d1e21.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1593841367872/247_GIALLO-MODENA_c8b46e.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1593841367872/245_ROSSO-CORSA_cb4961.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1593841367872/244_ROSSO-MUGELLO_682d44.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1593841367872/233_BLU-TOUR-DE-FRANCE_274179.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1593841367872/246_ROSSO-SCUDERIA_de4234.jpg",
+      "https://stimg.cardekho.com/images/car-images/930x620/Ferrari/Roma/7857/1593841367872/228_GRIGIO-SCURO_383d42.jpg"
+    ]
+  }
+}
